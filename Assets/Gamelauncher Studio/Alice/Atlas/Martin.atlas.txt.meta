@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cfa43b5b09b2920489d46588d5c6f360
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 411554
+  packageName: Alice 2D Animated Spine Character
+  packageVersion: 1.0
+  assetPath: Assets/Gamelauncher Studio/Alice/Atlas/Martin.atlas.txt
+  uploadId: 1005998

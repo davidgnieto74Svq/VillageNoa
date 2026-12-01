@@ -1,0 +1,2000 @@
+fileFormatVersion: 2
+guid: 75c83e767642c724a9ef330135af458d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4983382228729942819
+    second: ghost-atlas-v4_0
+  - first:
+      213: 9166094238577082577
+    second: ghost-atlas-v4_1
+  - first:
+      213: 8563200189259918081
+    second: ghost-atlas-v4_2
+  - first:
+      213: -7902377174711858451
+    second: ghost-atlas-v4_3
+  - first:
+      213: -8250467926319758864
+    second: ghost-atlas-v4_4
+  - first:
+      213: 531746129269852267
+    second: ghost-atlas-v4_5
+  - first:
+      213: -1800664792201141584
+    second: ghost-atlas-v4_6
+  - first:
+      213: -4981053383758912808
+    second: ghost-atlas-v4_7
+  - first:
+      213: -4738346117535261087
+    second: ghost-atlas-v4_8
+  - first:
+      213: -3337335928995261872
+    second: ghost-atlas-v4_9
+  - first:
+      213: 5692457311085151507
+    second: ghost-atlas-v4_10
+  - first:
+      213: -5716060617955285577
+    second: ghost-atlas-v4_11
+  - first:
+      213: 3842207160005545239
+    second: ghost-atlas-v4_12
+  - first:
+      213: -8992867889567883317
+    second: ghost-atlas-v4_13
+  - first:
+      213: -5865895978875827522
+    second: ghost-atlas-v4_14
+  - first:
+      213: 6814739741184016029
+    second: ghost-atlas-v4_15
+  - first:
+      213: -6467967978317776170
+    second: ghost-atlas-v4_16
+  - first:
+      213: 3488396146449937844
+    second: ghost-atlas-v4_17
+  - first:
+      213: -3861795928061231540
+    second: ghost-atlas-v4_18
+  - first:
+      213: 7667155944300642404
+    second: ghost-atlas-v4_19
+  - first:
+      213: -8089991105962552374
+    second: ghost-atlas-v4_20
+  - first:
+      213: -2301756240502241198
+    second: ghost-atlas-v4_21
+  - first:
+      213: -4392301446220982692
+    second: ghost-atlas-v4_22
+  - first:
+      213: 6666924486520625686
+    second: ghost-atlas-v4_23
+  - first:
+      213: 1106833102763279169
+    second: ghost-atlas-v4_24
+  - first:
+      213: -7358711809654931472
+    second: ghost-atlas-v4_25
+  - first:
+      213: -3737654218708485947
+    second: ghost-atlas-v4_26
+  - first:
+      213: -3326970241154455472
+    second: ghost-atlas-v4_27
+  - first:
+      213: -6791741181798715812
+    second: ghost-atlas-v4_28
+  - first:
+      213: 1272874111178883375
+    second: ghost-atlas-v4_29
+  - first:
+      213: 7911422098757885946
+    second: ghost-atlas-v4_30
+  - first:
+      213: -8801274247240149288
+    second: ghost-atlas-v4_31
+  - first:
+      213: -1123466823967157890
+    second: ghost-atlas-v4_32
+  - first:
+      213: 4094316511793517973
+    second: ghost-atlas-v4_33
+  - first:
+      213: -2131879208683210208
+    second: ghost-atlas-v4_34
+  - first:
+      213: 84609803884742085
+    second: ghost-atlas-v4_35
+  - first:
+      213: -3209105386913088797
+    second: ghost-atlas-v4_36
+  - first:
+      213: 7371957501597046197
+    second: ghost-atlas-v4_37
+  - first:
+      213: -6194318135016967169
+    second: ghost-atlas-v4_38
+  - first:
+      213: -4858696996849964235
+    second: ghost-atlas-v4_39
+  - first:
+      213: 421554519870239777
+    second: ghost-atlas-v4_40
+  - first:
+      213: -3616975637557717163
+    second: ghost-atlas-v4_41
+  - first:
+      213: 1707135100113288835
+    second: ghost-atlas-v4_42
+  - first:
+      213: 1674131475469219464
+    second: ghost-atlas-v4_43
+  - first:
+      213: 5913834203074307902
+    second: ghost-atlas-v4_44
+  - first:
+      213: -4388895793762781555
+    second: ghost-atlas-v4_45
+  - first:
+      213: -387846965372802292
+    second: ghost-atlas-v4_46
+  - first:
+      213: -2677264906499571067
+    second: ghost-atlas-v4_47
+  - first:
+      213: 3170811889162302517
+    second: ghost-atlas-v4_48
+  - first:
+      213: 1431217050134642741
+    second: ghost-atlas-v4_49
+  - first:
+      213: -1979429785633616406
+    second: ghost-atlas-v4_50
+  - first:
+      213: 6758501490415164878
+    second: ghost-atlas-v4_51
+  - first:
+      213: -7033342011536832120
+    second: ghost-atlas-v4_52
+  - first:
+      213: -4478389628061017095
+    second: ghost-atlas-v4_53
+  - first:
+      213: 5401328527776365854
+    second: ghost-atlas-v4_54
+  - first:
+      213: -7321451525228610210
+    second: ghost-atlas-v4_55
+  - first:
+      213: -2247704495930545782
+    second: ghost-atlas-v4_56
+  - first:
+      213: 4783356404080120885
+    second: ghost-atlas-v4_57
+  - first:
+      213: 708001710966848129
+    second: ghost-atlas-v4_58
+  - first:
+      213: 6077730885599567791
+    second: ghost-atlas-v4_59
+  - first:
+      213: 9036894553492898779
+    second: ghost-atlas-v4_60
+  - first:
+      213: -4182878986102344182
+    second: ghost-atlas-v4_61
+  - first:
+      213: 4397284471994657964
+    second: ghost-atlas-v4_62
+  - first:
+      213: -4523772224328267466
+    second: ghost-atlas-v4_63
+  - first:
+      213: 1811007033849344835
+    second: ghost-atlas-v4_64
+  - first:
+      213: 652805999644314343
+    second: ghost-atlas-v4_65
+  - first:
+      213: 6628547094499238258
+    second: ghost-atlas-v4_66
+  - first:
+      213: -1054432947124867178
+    second: ghost-atlas-v4_67
+  - first:
+      213: -7938394567857656921
+    second: ghost-atlas-v4_68
+  - first:
+      213: 126829198695132762
+    second: ghost-atlas-v4_69
+  - first:
+      213: -5056095442108177995
+    second: ghost-atlas-v4_70
+  - first:
+      213: 2747660495783566676
+    second: ghost-atlas-v4_71
+  - first:
+      213: -7461392940775797984
+    second: ghost-atlas-v4_72
+  - first:
+      213: -935741772053277957
+    second: ghost-atlas-v4_73
+  - first:
+      213: -9154864352329369728
+    second: ghost-atlas-v4_74
+  - first:
+      213: -5983516553475287764
+    second: ghost-atlas-v4_75
+  - first:
+      213: -3017004490199303729
+    second: ghost-atlas-v4_76
+  - first:
+      213: -3977515449466803586
+    second: ghost-atlas-v4_77
+  - first:
+      213: 6684833630042993607
+    second: ghost-atlas-v4_78
+  - first:
+      213: -877770547536359238
+    second: ghost-atlas-v4_79
+  - first:
+      213: -3832460139643977482
+    second: ghost-atlas-v4_80
+  - first:
+      213: 201431150619689310
+    second: ghost-atlas-v4_81
+  - first:
+      213: -2338945346684508171
+    second: ghost-atlas-v4_82
+  - first:
+      213: -3438713052260205964
+    second: ghost-atlas-v4_83
+  - first:
+      213: -5996711774157390125
+    second: ghost-atlas-v4_84
+  - first:
+      213: 8146144492084283428
+    second: ghost-atlas-v4_85
+  - first:
+      213: 7787856956038255369
+    second: ghost-atlas-v4_86
+  - first:
+      213: -2358638207773485720
+    second: ghost-atlas-v4_87
+  - first:
+      213: -7792190266295926000
+    second: ghost-atlas-v4_88
+  - first:
+      213: -9106345533397604532
+    second: ghost-atlas-v4_89
+  - first:
+      213: -2908436620934250233
+    second: ghost-atlas-v4_90
+  - first:
+      213: -3165173829239791771
+    second: ghost-atlas-v4_91
+  - first:
+      213: -6100581882909958188
+    second: ghost-atlas-v4_92
+  - first:
+      213: -9056755937229624376
+    second: ghost-atlas-v4_93
+  - first:
+      213: 8632131194423835545
+    second: ghost-atlas-v4_94
+  - first:
+      213: -8840315450663166549
+    second: ghost-atlas-v4_95
+  - first:
+      213: -6283043354952665823
+    second: ghost-atlas-v4_96
+  - first:
+      213: -5285114189315728844
+    second: ghost-atlas-v4_97
+  - first:
+      213: -5460297586974736008
+    second: ghost-atlas-v4_98
+  - first:
+      213: -4438778566262393530
+    second: ghost-atlas-v4_99
+  - first:
+      213: 8426601727458735349
+    second: ghost-atlas-v4_100
+  - first:
+      213: -3481418911932035796
+    second: ghost-atlas-v4_101
+  - first:
+      213: -2384060426024225892
+    second: ghost-atlas-v4_102
+  - first:
+      213: -6798681412201772229
+    second: ghost-atlas-v4_103
+  - first:
+      213: -900658544761873423
+    second: ghost-atlas-v4_104
+  - first:
+      213: 3545760643509058911
+    second: ghost-atlas-v4_105
+  - first:
+      213: -9115798051246694086
+    second: ghost-atlas-v4_106
+  - first:
+      213: -4047967003049337861
+    second: ghost-atlas-v4_107
+  - first:
+      213: 8978348896961486511
+    second: ghost-atlas-v4_108
+  - first:
+      213: 3723469414575297081
+    second: ghost-atlas-v4_109
+  - first:
+      213: -6826280614796192954
+    second: ghost-atlas-v4_110
+  - first:
+      213: -2938901703785634835
+    second: ghost-atlas-v4_111
+  - first:
+      213: -3412470068771748886
+    second: ghost-atlas-v4_112
+  - first:
+      213: -6723950114049941236
+    second: ghost-atlas-v4_113
+  - first:
+      213: -5478962977751746637
+    second: ghost-atlas-v4_114
+  - first:
+      213: 8191596599796014736
+    second: ghost-atlas-v4_115
+  - first:
+      213: 610311530117957444
+    second: ghost-atlas-v4_116
+  - first:
+      213: 8109868333636212377
+    second: ghost-atlas-v4_117
+  - first:
+      213: -8547645213409423622
+    second: ghost-atlas-v4_118
+  - first:
+      213: 4778867011887069814
+    second: ghost-atlas-v4_119
+  - first:
+      213: 846319588454136447
+    second: ghost-atlas-v4_120
+  - first:
+      213: 9023681167614020270
+    second: ghost-atlas-v4_121
+  - first:
+      213: -5566700866686837821
+    second: ghost-atlas-v4_122
+  - first:
+      213: -6526705163074841964
+    second: ghost-atlas-v4_123
+  - first:
+      213: 5815794278381468950
+    second: ghost-atlas-v4_124
+  - first:
+      213: -709450230678837257
+    second: ghost-atlas-v4_125
+  - first:
+      213: -1546634985648882378
+    second: ghost-atlas-v4_126
+  - first:
+      213: -3418739651128500330
+    second: ghost-atlas-v4_127
+  - first:
+      213: -7860897039388019453
+    second: ghost-atlas-v4_128
+  - first:
+      213: 6837357319782585705
+    second: ghost-atlas-v4_129
+  - first:
+      213: -3563405589723964965
+    second: ghost-atlas-v4_130
+  - first:
+      213: 9117327409631111629
+    second: ghost-atlas-v4_131
+  - first:
+      213: -7300694069071720472
+    second: ghost-atlas-v4_132
+  - first:
+      213: -1105584169097701430
+    second: ghost-atlas-v4_133
+  - first:
+      213: 844659570200107576
+    second: ghost-atlas-v4_134
+  - first:
+      213: 4025163751255888964
+    second: ghost-atlas-v4_135
+  - first:
+      213: -4135041232678323738
+    second: ghost-atlas-v4_136
+  - first:
+      213: 3331966854928534303
+    second: ghost-atlas-v4_137
+  - first:
+      213: -8310402543919013005
+    second: ghost-atlas-v4_138
+  - first:
+      213: -6609070110181191360
+    second: ghost-atlas-v4_139
+  - first:
+      213: 4126595274099547351
+    second: ghost-atlas-v4_140
+  - first:
+      213: -4116523925383187460
+    second: ghost-atlas-v4_141
+  - first:
+      213: -2281959916966903996
+    second: ghost-atlas-v4_142
+  - first:
+      213: -4549885715522592839
+    second: ghost-atlas-v4_143
+  - first:
+      213: 7194390456691246648
+    second: ghost-atlas-v4_144
+  - first:
+      213: 837723947582488852
+    second: ghost-atlas-v4_145
+  - first:
+      213: 4291879721086471862
+    second: ghost-atlas-v4_146
+  - first:
+      213: -8613925403408453649
+    second: ghost-atlas-v4_147
+  - first:
+      213: -200545718307075868
+    second: ghost-atlas-v4_148
+  - first:
+      213: 8867910347535489926
+    second: ghost-atlas-v4_149
+  - first:
+      213: -8500147843005618612
+    second: ghost-atlas-v4_150
+  - first:
+      213: 3939288565236197686
+    second: ghost-atlas-v4_151
+  - first:
+      213: -8218887990087519324
+    second: ghost-atlas-v4_152
+  - first:
+      213: -7613165957675942537
+    second: ghost-atlas-v4_153
+  - first:
+      213: -3272433266183455
+    second: ghost-atlas-v4_154
+  - first:
+      213: -79071655006479795
+    second: ghost-atlas-v4_155
+  - first:
+      213: 8352854127998881037
+    second: ghost-atlas-v4_156
+  - first:
+      213: -4400281933662647576
+    second: ghost-atlas-v4_157
+  - first:
+      213: -5405030228339399330
+    second: ghost-atlas-v4_158
+  - first:
+      213: -6654717572204911443
+    second: ghost-atlas-v4_159
+  - first:
+      213: -3265807729900721851
+    second: ghost-atlas-v4_160
+  - first:
+      213: -5590829265179643438
+    second: ghost-atlas-v4_161
+  - first:
+      213: -186989377271568780
+    second: ghost-atlas-v4_162
+  - first:
+      213: 1514547409850688572
+    second: ghost-atlas-v4_163
+  - first:
+      213: -1368688694721044228
+    second: ghost-atlas-v4_164
+  - first:
+      213: -1025988456589463725
+    second: ghost-atlas-v4_165
+  - first:
+      213: 7208558072256271901
+    second: ghost-atlas-v4_166
+  - first:
+      213: -5806791035127264730
+    second: ghost-atlas-v4_167
+  - first:
+      213: -1471696399706391285
+    second: ghost-atlas-v4_168
+  - first:
+      213: 1916844755275764924
+    second: ghost-atlas-v4_169
+  - first:
+      213: 8830818304355139078
+    second: ghost-atlas-v4_170
+  - first:
+      213: -3285547827257141828
+    second: ghost-atlas-v4_171
+  - first:
+      213: -5016693725218702892
+    second: ghost-atlas-v4_172
+  - first:
+      213: -6538677146484262994
+    second: ghost-atlas-v4_173
+  - first:
+      213: -6079892395564280865
+    second: ghost-atlas-v4_174
+  - first:
+      213: -3631067480012123650
+    second: ghost-atlas-v4_175
+  - first:
+      213: -6428911814261373024
+    second: ghost-atlas-v4_176
+  - first:
+      213: -3970579614111354907
+    second: ghost-atlas-v4_177
+  - first:
+      213: 450878126905914027
+    second: ghost-atlas-v4_178
+  - first:
+      213: 7723583033296074725
+    second: ghost-atlas-v4_179
+  - first:
+      213: -185076742023562208
+    second: ghost-atlas-v4_180
+  - first:
+      213: -345245597053511841
+    second: ghost-atlas-v4_181
+  - first:
+      213: -6455439200106264936
+    second: ghost-atlas-v4_182
+  - first:
+      213: 5516182174550045094
+    second: ghost-atlas-v4_183
+  - first:
+      213: 1737624865329213174
+    second: ghost-atlas-v4_184
+  - first:
+      213: 270804271355564304
+    second: ghost-atlas-v4_185
+  - first:
+      213: -1021856827260300909
+    second: ghost-atlas-v4_186
+  - first:
+      213: 1855534173299588464
+    second: ghost-atlas-v4_187
+  - first:
+      213: -3755437000493175780
+    second: ghost-atlas-v4_188
+  - first:
+      213: -7361757300902705009
+    second: ghost-atlas-v4_189
+  - first:
+      213: -6966818932965330267
+    second: ghost-atlas-v4_190
+  - first:
+      213: 7762476938701838495
+    second: ghost-atlas-v4_191
+  - first:
+      213: 3548904656057140009
+    second: ghost-atlas-v4_192
+  - first:
+      213: 6452914278055820069
+    second: ghost-atlas-v4_193
+  - first:
+      213: 3675758076392035106
+    second: ghost-atlas-v4_194
+  - first:
+      213: -5538498603601374452
+    second: ghost-atlas-v4_195
+  - first:
+      213: 2972649372503313675
+    second: ghost-atlas-v4_196
+  - first:
+      213: -4723413537308170374
+    second: ghost-atlas-v4_197
+  - first:
+      213: 5582302390897684095
+    second: ghost-atlas-v4_198
+  - first:
+      213: 8486476301184530173
+    second: ghost-atlas-v4_199
+  - first:
+      213: 2639059139715259014
+    second: ghost-atlas-v4_200
+  - first:
+      213: -575672125652338955
+    second: ghost-atlas-v4_201
+  - first:
+      213: 2306800056649725776
+    second: ghost-atlas-v4_202
+  - first:
+      213: -8795150058400537230
+    second: ghost-atlas-v4_203
+  - first:
+      213: 6699895449142812536
+    second: ghost-atlas-v4_204
+  - first:
+      213: 6397426711848905298
+    second: ghost-atlas-v4_205
+  - first:
+      213: -8137565879813614356
+    second: ghost-atlas-v4_206
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ghost-idle-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fcc41745ce24a2c6736d86d32aac6f7
+      internalID: -451556983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-idle-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac933ab241eb69bdc3abb1408598ad4
+      internalID: 1943207446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-idle-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9638b6f5856aabb3ffc15bd1da29a49a
+      internalID: 1785258227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-idle-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92ea283a07822657aa33928b629a1986
+      internalID: 767062953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-idle-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76832c9bb59779aa3f9462ceb5fb67c7
+      internalID: -769203028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-idle-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547de53d54aba1a5ad86852eb26e9186
+      internalID: -724152067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-happy-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34bbf1c37dbf6d529bd80accff5bdcd2
+      internalID: -37644214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-happy-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9d4c5e0d5576ef7a1261e59ea64ab1
+      internalID: 1567921712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-happy-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c76cdb957eed43ec34882e014d56d66
+      internalID: 1437515405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-happy-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 266aeacca49732965463154cb1f97e10
+      internalID: -760879702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-happy-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8e4cf6b0d0262434da36c0f1de9c0dc
+      internalID: -1805423303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-happy-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 933cd7a06e7d5e804a8e3a5b4446e2b2
+      internalID: 697790051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-cry-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9261ee87182c12b3b9a520dba893982
+      internalID: 1717586890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-cry-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03fa117a2533e9068c74f3b7ca26d32b
+      internalID: -1677726874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-cry-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab876c3da0936423d3ee2e63ea1973a
+      internalID: -378864428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-cry-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aab56c3df2b14917eafd60a47e8c858
+      internalID: 1705023288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-cry-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e57749330fa9ad90d0a3c5d0732560d3
+      internalID: -1475107168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-cry-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac09816ba33801a93ffeba67375b207
+      internalID: -442341469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d3d0a506309ac6029c7cdac893b984
+      internalID: 914967626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac8c706e020648f7c9d29a28e791a6f
+      internalID: 1291597203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d27c3af23efeeeacda3614afaf50d5
+      internalID: -355487125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bde1d686192c5be2204169b42b9b4407
+      internalID: 1754582678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94cc3fa40268ae5b906126c619a3acb7
+      internalID: -1624135127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 675857de1b36c0b4e7a0f574598734cf
+      internalID: 503420108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7795b3e17f381934a528044478168f8
+      internalID: -1641937442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-walk-7
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c1fcb09acda5bec4ff63c41a4eb7a5
+      internalID: -404612850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-attack-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 024c6b4c84e1c520abfc6d54ce587360
+      internalID: 1736949798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-attack-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90009c4ae5b0ae170084ce9caf72b6e
+      internalID: -1127330148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-attack-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc1a42a5c2683ded2d74c95afb9b091
+      internalID: -71480433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-attack-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19961f2496df045bb4410101ce8f6dfb
+      internalID: -673242161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-attack-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa0fee84097db958ad13f16e2fbcae7c
+      internalID: 1299684059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-attack-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e513d6040f877028d659d51d4a74438
+      internalID: -403074395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-jump-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb813869ec146081f57ecc4cfc55ed9
+      internalID: 227451564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-jump-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e172aa0ffd400ef523e9b765b56220
+      internalID: 1916396732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-jump-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08a4d050b63014fd087dcc2f11307e90
+      internalID: 916041138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-jump-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7dc7f3fc841c08c63f558e002e74d91
+      internalID: -1484009055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-jump-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec3a7f90d8301d25d5423b64a4ca8381
+      internalID: 681196976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-jump-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 760456964253111014032a4b72b0fd1e
+      internalID: 250611341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d29f932c59615c91d28bbae3adeae69
+      internalID: -1098408315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a649df030af0b28bcfde90a145f7570d
+      internalID: 1047495610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d19e0cae0f583d37390bd3adbd4fe5de
+      internalID: 199864309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72fe392cfd67cb267c4b48909f6af575
+      internalID: 678459406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb3c640100279739eec834cc379e733b
+      internalID: 1306507251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b96637692c46b504a2643c4cd529182
+      internalID: -869495740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f62c1ee2bdf33e04c57fead81aee6edb
+      internalID: 1924429653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-hit-7
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc3751c2a48611a326592f615cd29ea
+      internalID: 795415760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aedbc68a3d01ea988b77b10a62e8f20c
+      internalID: -1466035673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ba412201886485d173960b5493d87c
+      internalID: 1352651787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb8a65a8b1c5bd9d070bb7f31e2267e
+      internalID: -819277368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689d83536cdb8d3154c7b8c8f5babbe4
+      internalID: -1009937002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d50b4ae334ab8abd44eebcdb56320219
+      internalID: -1989304165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf540d24d6fb02e4a16701c3ece1911
+      internalID: -1590310981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 618ab45f9355426fa23f0f3f80ef0080
+      internalID: -2109876331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost-death-7
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c451b59e0aaeed6c2aa93af4fffa2bcd
+      internalID: 1377169641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c1561262698b2894bac9d67ca87a0919
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ghost-attack-0: 1736949798
+      ghost-attack-1: -1127330148
+      ghost-attack-2: -71480433
+      ghost-attack-3: -673242161
+      ghost-attack-4: 1299684059
+      ghost-attack-5: -403074395
+      ghost-cry-0: 1717586890
+      ghost-cry-1: -1677726874
+      ghost-cry-2: -378864428
+      ghost-cry-3: 1705023288
+      ghost-cry-4: -1475107168
+      ghost-cry-5: -442341469
+      ghost-death-0: -1466035673
+      ghost-death-1: 1352651787
+      ghost-death-2: -819277368
+      ghost-death-3: -1009937002
+      ghost-death-4: -1989304165
+      ghost-death-5: -1590310981
+      ghost-death-6: -2109876331
+      ghost-death-7: 1377169641
+      ghost-happy-0: -37644214
+      ghost-happy-1: 1567921712
+      ghost-happy-2: 1437515405
+      ghost-happy-3: -760879702
+      ghost-happy-4: -1805423303
+      ghost-happy-5: 697790051
+      ghost-hit-0: -1098408315
+      ghost-hit-1: 1047495610
+      ghost-hit-2: 199864309
+      ghost-hit-3: 678459406
+      ghost-hit-4: 1306507251
+      ghost-hit-5: -869495740
+      ghost-hit-6: 1924429653
+      ghost-hit-7: 795415760
+      ghost-idle-0: -451556983
+      ghost-idle-1: 1943207446
+      ghost-idle-2: 1785258227
+      ghost-idle-3: 767062953
+      ghost-idle-4: -769203028
+      ghost-idle-5: -724152067
+      ghost-jump-0: 227451564
+      ghost-jump-1: 1916396732
+      ghost-jump-2: 916041138
+      ghost-jump-3: -1484009055
+      ghost-jump-4: 681196976
+      ghost-jump-5: 250611341
+      ghost-walk-0: 914967626
+      ghost-walk-1: 1291597203
+      ghost-walk-2: -355487125
+      ghost-walk-3: 1754582678
+      ghost-walk-4: -1624135127
+      ghost-walk-5: 503420108
+      ghost-walk-6: -1641937442
+      ghost-walk-7: -404612850
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 430490
+  packageName: Little Monsters - Character Pack 01
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Little Monsters/Character Pack 1/Source/ghost/ghost-atlas-v4.png
+  uploadId: 1053994

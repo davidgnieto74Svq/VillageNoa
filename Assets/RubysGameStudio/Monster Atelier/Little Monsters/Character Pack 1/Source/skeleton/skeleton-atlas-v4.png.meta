@@ -1,0 +1,2885 @@
+fileFormatVersion: 2
+guid: 32f17c85795c63348a02949742e4c4c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3247774960015054237
+    second: skeleton-atlas-v4_0
+  - first:
+      213: 2708510012979255182
+    second: skeleton-atlas-v4_1
+  - first:
+      213: -2736295427618762805
+    second: skeleton-atlas-v4_2
+  - first:
+      213: 4668225956828911800
+    second: skeleton-atlas-v4_3
+  - first:
+      213: -6746454021124034459
+    second: skeleton-atlas-v4_4
+  - first:
+      213: -3275247714681423150
+    second: skeleton-atlas-v4_5
+  - first:
+      213: 486072895385508499
+    second: skeleton-atlas-v4_6
+  - first:
+      213: -5772777943577493067
+    second: skeleton-atlas-v4_7
+  - first:
+      213: 2062364771073303260
+    second: skeleton-atlas-v4_8
+  - first:
+      213: 886987610660975120
+    second: skeleton-atlas-v4_9
+  - first:
+      213: 8016762995238032695
+    second: skeleton-atlas-v4_10
+  - first:
+      213: 517888449856868062
+    second: skeleton-atlas-v4_11
+  - first:
+      213: -2468847012412174133
+    second: skeleton-atlas-v4_12
+  - first:
+      213: -1914191599414489841
+    second: skeleton-atlas-v4_13
+  - first:
+      213: -7978899667105933502
+    second: skeleton-atlas-v4_14
+  - first:
+      213: 8523235548126535831
+    second: skeleton-atlas-v4_15
+  - first:
+      213: 6506202987654431811
+    second: skeleton-atlas-v4_16
+  - first:
+      213: -3522606071961560754
+    second: skeleton-atlas-v4_17
+  - first:
+      213: -1336869968408086787
+    second: skeleton-atlas-v4_18
+  - first:
+      213: 1406894876896115793
+    second: skeleton-atlas-v4_19
+  - first:
+      213: 7634684827313079136
+    second: skeleton-atlas-v4_20
+  - first:
+      213: -9151709623000243380
+    second: skeleton-atlas-v4_21
+  - first:
+      213: -281968619107777707
+    second: skeleton-atlas-v4_22
+  - first:
+      213: -1241214302432840790
+    second: skeleton-atlas-v4_23
+  - first:
+      213: -5628830784017533624
+    second: skeleton-atlas-v4_24
+  - first:
+      213: -7549457405892282788
+    second: skeleton-atlas-v4_25
+  - first:
+      213: -981689345599584428
+    second: skeleton-atlas-v4_26
+  - first:
+      213: -1456743305058383071
+    second: skeleton-atlas-v4_27
+  - first:
+      213: 9001754661383997963
+    second: skeleton-atlas-v4_28
+  - first:
+      213: 1308754027951335043
+    second: skeleton-atlas-v4_29
+  - first:
+      213: -722967358958892147
+    second: skeleton-atlas-v4_30
+  - first:
+      213: -3673510496179408019
+    second: skeleton-atlas-v4_31
+  - first:
+      213: -1963113426197085063
+    second: skeleton-atlas-v4_32
+  - first:
+      213: -5955868859829602984
+    second: skeleton-atlas-v4_33
+  - first:
+      213: -3954995289441416081
+    second: skeleton-atlas-v4_34
+  - first:
+      213: -3332180570019890084
+    second: skeleton-atlas-v4_35
+  - first:
+      213: -5483203379096149260
+    second: skeleton-atlas-v4_36
+  - first:
+      213: 6847579921965911877
+    second: skeleton-atlas-v4_37
+  - first:
+      213: -6704260873195969321
+    second: skeleton-atlas-v4_38
+  - first:
+      213: -853486317469918708
+    second: skeleton-atlas-v4_39
+  - first:
+      213: 7213183879386311552
+    second: skeleton-atlas-v4_40
+  - first:
+      213: 9187164388730235796
+    second: skeleton-atlas-v4_41
+  - first:
+      213: 1211737412291261770
+    second: skeleton-atlas-v4_42
+  - first:
+      213: -2245357928342728034
+    second: skeleton-atlas-v4_43
+  - first:
+      213: -4008371361380920519
+    second: skeleton-atlas-v4_44
+  - first:
+      213: 2514464158405433343
+    second: skeleton-atlas-v4_45
+  - first:
+      213: -836657544511580679
+    second: skeleton-atlas-v4_46
+  - first:
+      213: -1711237626651416068
+    second: skeleton-atlas-v4_47
+  - first:
+      213: 9198836562488263128
+    second: skeleton-atlas-v4_48
+  - first:
+      213: -4193487822337070283
+    second: skeleton-atlas-v4_49
+  - first:
+      213: 5664528791589759161
+    second: skeleton-atlas-v4_50
+  - first:
+      213: 6466879120441050557
+    second: skeleton-atlas-v4_51
+  - first:
+      213: 7631618411146688959
+    second: skeleton-atlas-v4_52
+  - first:
+      213: -7708916729077816686
+    second: skeleton-atlas-v4_53
+  - first:
+      213: 4877294227169082273
+    second: skeleton-atlas-v4_54
+  - first:
+      213: -1146682125272626093
+    second: skeleton-atlas-v4_55
+  - first:
+      213: 7479481479509484807
+    second: skeleton-atlas-v4_56
+  - first:
+      213: -3360156870223752528
+    second: skeleton-atlas-v4_57
+  - first:
+      213: 3084314926010385599
+    second: skeleton-atlas-v4_58
+  - first:
+      213: -3851680875611904911
+    second: skeleton-atlas-v4_59
+  - first:
+      213: -1231071422973254694
+    second: skeleton-atlas-v4_60
+  - first:
+      213: 577100893453879217
+    second: skeleton-atlas-v4_61
+  - first:
+      213: -4318689744651418167
+    second: skeleton-atlas-v4_62
+  - first:
+      213: -7685095981839536548
+    second: skeleton-atlas-v4_63
+  - first:
+      213: -8352169674036028739
+    second: skeleton-atlas-v4_64
+  - first:
+      213: -272057587288349295
+    second: skeleton-atlas-v4_65
+  - first:
+      213: -6996249984468585545
+    second: skeleton-atlas-v4_66
+  - first:
+      213: 5920587986305908496
+    second: skeleton-atlas-v4_67
+  - first:
+      213: 6007880286444435427
+    second: skeleton-atlas-v4_68
+  - first:
+      213: 3917836612205555956
+    second: skeleton-atlas-v4_69
+  - first:
+      213: 7896573819582766843
+    second: skeleton-atlas-v4_70
+  - first:
+      213: -3374131649215168113
+    second: skeleton-atlas-v4_71
+  - first:
+      213: -3602360907446140110
+    second: skeleton-atlas-v4_72
+  - first:
+      213: 5875608116497628391
+    second: skeleton-atlas-v4_73
+  - first:
+      213: -2203842161365257817
+    second: skeleton-atlas-v4_74
+  - first:
+      213: -8086272386092572087
+    second: skeleton-atlas-v4_75
+  - first:
+      213: -1372073886197014638
+    second: skeleton-atlas-v4_76
+  - first:
+      213: -7211731225788004549
+    second: skeleton-atlas-v4_77
+  - first:
+      213: 6650340467069347971
+    second: skeleton-atlas-v4_78
+  - first:
+      213: 651560772516585165
+    second: skeleton-atlas-v4_79
+  - first:
+      213: 5194271946587296760
+    second: skeleton-atlas-v4_80
+  - first:
+      213: 8409125368399037486
+    second: skeleton-atlas-v4_81
+  - first:
+      213: 2959986003115616666
+    second: skeleton-atlas-v4_82
+  - first:
+      213: -3537511329470900873
+    second: skeleton-atlas-v4_83
+  - first:
+      213: -1548643401380114590
+    second: skeleton-atlas-v4_84
+  - first:
+      213: 3437139989064161771
+    second: skeleton-atlas-v4_85
+  - first:
+      213: 3869410736885462870
+    second: skeleton-atlas-v4_86
+  - first:
+      213: 5561002652942390006
+    second: skeleton-atlas-v4_87
+  - first:
+      213: 7756576126547700483
+    second: skeleton-atlas-v4_88
+  - first:
+      213: -3694380363678330548
+    second: skeleton-atlas-v4_89
+  - first:
+      213: 1672774389084085768
+    second: skeleton-atlas-v4_90
+  - first:
+      213: -9047578030554433710
+    second: skeleton-atlas-v4_91
+  - first:
+      213: 2457376379683731450
+    second: skeleton-atlas-v4_92
+  - first:
+      213: -7462033998161609676
+    second: skeleton-atlas-v4_93
+  - first:
+      213: -281536640553133710
+    second: skeleton-atlas-v4_94
+  - first:
+      213: 6837516429404616372
+    second: skeleton-atlas-v4_95
+  - first:
+      213: -537958760233657324
+    second: skeleton-atlas-v4_96
+  - first:
+      213: -6377346753036518439
+    second: skeleton-atlas-v4_97
+  - first:
+      213: -5088714177784421827
+    second: skeleton-atlas-v4_98
+  - first:
+      213: -3909082647832875122
+    second: skeleton-atlas-v4_99
+  - first:
+      213: -7187181637576930526
+    second: skeleton-atlas-v4_100
+  - first:
+      213: -5408630717474105954
+    second: skeleton-atlas-v4_101
+  - first:
+      213: -5890943394656138195
+    second: skeleton-atlas-v4_102
+  - first:
+      213: -6082046242017114742
+    second: skeleton-atlas-v4_103
+  - first:
+      213: 1687153925995553142
+    second: skeleton-atlas-v4_104
+  - first:
+      213: 6194952549734416252
+    second: skeleton-atlas-v4_105
+  - first:
+      213: -3918466035621433222
+    second: skeleton-atlas-v4_106
+  - first:
+      213: -1362607641505010895
+    second: skeleton-atlas-v4_107
+  - first:
+      213: 4944501074285836889
+    second: skeleton-atlas-v4_108
+  - first:
+      213: -6059002318606048981
+    second: skeleton-atlas-v4_109
+  - first:
+      213: -5901988331751742854
+    second: skeleton-atlas-v4_110
+  - first:
+      213: 6298177394957228886
+    second: skeleton-atlas-v4_111
+  - first:
+      213: -1673330364052934759
+    second: skeleton-atlas-v4_112
+  - first:
+      213: -4952441779516988786
+    second: skeleton-atlas-v4_113
+  - first:
+      213: 1463108735417506244
+    second: skeleton-atlas-v4_114
+  - first:
+      213: 8264980518920375349
+    second: skeleton-atlas-v4_115
+  - first:
+      213: -7174160487966375180
+    second: skeleton-atlas-v4_116
+  - first:
+      213: -3958322034136909370
+    second: skeleton-atlas-v4_117
+  - first:
+      213: -3735579186729182368
+    second: skeleton-atlas-v4_118
+  - first:
+      213: 6215091862097169335
+    second: skeleton-atlas-v4_119
+  - first:
+      213: -5218770522952020038
+    second: skeleton-atlas-v4_120
+  - first:
+      213: 8960924354874756617
+    second: skeleton-atlas-v4_121
+  - first:
+      213: -2329234487198143851
+    second: skeleton-atlas-v4_122
+  - first:
+      213: 1509691800599951368
+    second: skeleton-atlas-v4_123
+  - first:
+      213: -3211387477999263006
+    second: skeleton-atlas-v4_124
+  - first:
+      213: -8356920019901709127
+    second: skeleton-atlas-v4_125
+  - first:
+      213: 2003126180347932152
+    second: skeleton-atlas-v4_126
+  - first:
+      213: 389569601335840487
+    second: skeleton-atlas-v4_127
+  - first:
+      213: -2783852626242615337
+    second: skeleton-atlas-v4_128
+  - first:
+      213: 581365962841602010
+    second: skeleton-atlas-v4_129
+  - first:
+      213: -2953985252443022489
+    second: skeleton-atlas-v4_130
+  - first:
+      213: 71397568001143031
+    second: skeleton-atlas-v4_131
+  - first:
+      213: -2150535589323546738
+    second: skeleton-atlas-v4_132
+  - first:
+      213: -3589155645425823433
+    second: skeleton-atlas-v4_133
+  - first:
+      213: 5834398476967937433
+    second: skeleton-atlas-v4_134
+  - first:
+      213: 3395474398204207558
+    second: skeleton-atlas-v4_135
+  - first:
+      213: -6682462045387414958
+    second: skeleton-atlas-v4_136
+  - first:
+      213: -6757459549872776085
+    second: skeleton-atlas-v4_137
+  - first:
+      213: -7658686996674645870
+    second: skeleton-atlas-v4_138
+  - first:
+      213: -2929158272794665180
+    second: skeleton-atlas-v4_139
+  - first:
+      213: 415663701026754150
+    second: skeleton-atlas-v4_140
+  - first:
+      213: 4372723712191209702
+    second: skeleton-atlas-v4_141
+  - first:
+      213: -1274077444804320819
+    second: skeleton-atlas-v4_142
+  - first:
+      213: -5052702450614195516
+    second: skeleton-atlas-v4_143
+  - first:
+      213: -8626422561502932599
+    second: skeleton-atlas-v4_144
+  - first:
+      213: 1353237528632648654
+    second: skeleton-atlas-v4_145
+  - first:
+      213: -6937966658578244371
+    second: skeleton-atlas-v4_146
+  - first:
+      213: -3935361572749310767
+    second: skeleton-atlas-v4_147
+  - first:
+      213: -5373009776972614533
+    second: skeleton-atlas-v4_148
+  - first:
+      213: -4540740824510889675
+    second: skeleton-atlas-v4_149
+  - first:
+      213: 5592949272025925385
+    second: skeleton-atlas-v4_150
+  - first:
+      213: -1433787228861578475
+    second: skeleton-atlas-v4_151
+  - first:
+      213: 661892408621058940
+    second: skeleton-atlas-v4_152
+  - first:
+      213: -3804802021173983858
+    second: skeleton-atlas-v4_153
+  - first:
+      213: 3197279756330923838
+    second: skeleton-atlas-v4_154
+  - first:
+      213: -5377443849060042787
+    second: skeleton-atlas-v4_155
+  - first:
+      213: 7368875290645896622
+    second: skeleton-atlas-v4_156
+  - first:
+      213: -4316747364017935779
+    second: skeleton-atlas-v4_157
+  - first:
+      213: 4338267908390040833
+    second: skeleton-atlas-v4_158
+  - first:
+      213: -8034287296658636845
+    second: skeleton-atlas-v4_159
+  - first:
+      213: -489990490536046580
+    second: skeleton-atlas-v4_160
+  - first:
+      213: -1256350256334212940
+    second: skeleton-atlas-v4_161
+  - first:
+      213: -5801092219446908680
+    second: skeleton-atlas-v4_162
+  - first:
+      213: 4987988794887892139
+    second: skeleton-atlas-v4_163
+  - first:
+      213: -9207673238829526393
+    second: skeleton-atlas-v4_164
+  - first:
+      213: 1421068306564221262
+    second: skeleton-atlas-v4_165
+  - first:
+      213: -4616349397729662426
+    second: skeleton-atlas-v4_166
+  - first:
+      213: -5493242416690877065
+    second: skeleton-atlas-v4_167
+  - first:
+      213: 3780035626495625514
+    second: skeleton-atlas-v4_168
+  - first:
+      213: -2662295415829237256
+    second: skeleton-atlas-v4_169
+  - first:
+      213: -8402718859644418772
+    second: skeleton-atlas-v4_170
+  - first:
+      213: -7400704511004009227
+    second: skeleton-atlas-v4_171
+  - first:
+      213: 3186195351615122028
+    second: skeleton-atlas-v4_172
+  - first:
+      213: 534294523686676204
+    second: skeleton-atlas-v4_173
+  - first:
+      213: 8330945078165446248
+    second: skeleton-atlas-v4_174
+  - first:
+      213: 8288066349047049504
+    second: skeleton-atlas-v4_175
+  - first:
+      213: -6633149896912332118
+    second: skeleton-atlas-v4_176
+  - first:
+      213: -6715694123203017375
+    second: skeleton-atlas-v4_177
+  - first:
+      213: 391096291096529863
+    second: skeleton-atlas-v4_178
+  - first:
+      213: -5955201260081557500
+    second: skeleton-atlas-v4_179
+  - first:
+      213: 5527819432914660233
+    second: skeleton-atlas-v4_180
+  - first:
+      213: 520142078297720897
+    second: skeleton-atlas-v4_181
+  - first:
+      213: 7301996517517520068
+    second: skeleton-atlas-v4_182
+  - first:
+      213: 2510297054894708380
+    second: skeleton-atlas-v4_183
+  - first:
+      213: 6987085650722298243
+    second: skeleton-atlas-v4_184
+  - first:
+      213: 7112482740953359048
+    second: skeleton-atlas-v4_185
+  - first:
+      213: -3563605754541453214
+    second: skeleton-atlas-v4_186
+  - first:
+      213: -9138542070605501745
+    second: skeleton-atlas-v4_187
+  - first:
+      213: 2602974522734695931
+    second: skeleton-atlas-v4_188
+  - first:
+      213: -5591420616619367029
+    second: skeleton-atlas-v4_189
+  - first:
+      213: -4338859830581111933
+    second: skeleton-atlas-v4_190
+  - first:
+      213: 7624640837161321900
+    second: skeleton-atlas-v4_191
+  - first:
+      213: 1921716341159273814
+    second: skeleton-atlas-v4_192
+  - first:
+      213: 9145994478144511976
+    second: skeleton-atlas-v4_193
+  - first:
+      213: -5495541547720947826
+    second: skeleton-atlas-v4_194
+  - first:
+      213: 7509759787124827940
+    second: skeleton-atlas-v4_195
+  - first:
+      213: -6149675386921383647
+    second: skeleton-atlas-v4_196
+  - first:
+      213: -5274675368088093578
+    second: skeleton-atlas-v4_197
+  - first:
+      213: -5136491965434551364
+    second: skeleton-atlas-v4_198
+  - first:
+      213: 7643945340180062797
+    second: skeleton-atlas-v4_199
+  - first:
+      213: 8641733304135614
+    second: skeleton-atlas-v4_200
+  - first:
+      213: 1731272137678716898
+    second: skeleton-atlas-v4_201
+  - first:
+      213: -1936284976748858250
+    second: skeleton-atlas-v4_202
+  - first:
+      213: 3034510823470905483
+    second: skeleton-atlas-v4_203
+  - first:
+      213: -6388626864661136422
+    second: skeleton-atlas-v4_204
+  - first:
+      213: 6089257453051886472
+    second: skeleton-atlas-v4_205
+  - first:
+      213: 1125281069251818991
+    second: skeleton-atlas-v4_206
+  - first:
+      213: 154132705537889463
+    second: skeleton-atlas-v4_207
+  - first:
+      213: 2823357968064291317
+    second: skeleton-atlas-v4_208
+  - first:
+      213: -419046634616911176
+    second: skeleton-atlas-v4_209
+  - first:
+      213: -8798324516598083495
+    second: skeleton-atlas-v4_210
+  - first:
+      213: 5002667613661540668
+    second: skeleton-atlas-v4_211
+  - first:
+      213: -1558345924227919475
+    second: skeleton-atlas-v4_212
+  - first:
+      213: 8633744364328817489
+    second: skeleton-atlas-v4_213
+  - first:
+      213: 4233702118577134962
+    second: skeleton-atlas-v4_214
+  - first:
+      213: -9077351056818869517
+    second: skeleton-atlas-v4_215
+  - first:
+      213: 2041802464162559164
+    second: skeleton-atlas-v4_216
+  - first:
+      213: 2969229887913093481
+    second: skeleton-atlas-v4_217
+  - first:
+      213: -8213981530089302029
+    second: skeleton-atlas-v4_218
+  - first:
+      213: -2550570457808457523
+    second: skeleton-atlas-v4_219
+  - first:
+      213: 3135528435037135604
+    second: skeleton-atlas-v4_220
+  - first:
+      213: -3657891942423954205
+    second: skeleton-atlas-v4_221
+  - first:
+      213: 8279510005314762795
+    second: skeleton-atlas-v4_222
+  - first:
+      213: 7416576650026256809
+    second: skeleton-atlas-v4_223
+  - first:
+      213: 7595257534176227135
+    second: skeleton-atlas-v4_224
+  - first:
+      213: -1711322918150135987
+    second: skeleton-atlas-v4_225
+  - first:
+      213: 4797916037895003254
+    second: skeleton-atlas-v4_226
+  - first:
+      213: -6620056332998925169
+    second: skeleton-atlas-v4_227
+  - first:
+      213: -71157506718279394
+    second: skeleton-atlas-v4_228
+  - first:
+      213: 5699278375030061108
+    second: skeleton-atlas-v4_229
+  - first:
+      213: -5136501615372200621
+    second: skeleton-atlas-v4_230
+  - first:
+      213: 6498849724594490232
+    second: skeleton-atlas-v4_231
+  - first:
+      213: 3291037229132159589
+    second: skeleton-atlas-v4_232
+  - first:
+      213: -2133838633427473742
+    second: skeleton-atlas-v4_233
+  - first:
+      213: 6740051973779040360
+    second: skeleton-atlas-v4_234
+  - first:
+      213: -2087928814545277785
+    second: skeleton-atlas-v4_235
+  - first:
+      213: -1267245921193040486
+    second: skeleton-atlas-v4_236
+  - first:
+      213: -5490627200515893836
+    second: skeleton-atlas-v4_237
+  - first:
+      213: -4031926599647393001
+    second: skeleton-atlas-v4_238
+  - first:
+      213: 2896021848543839468
+    second: skeleton-atlas-v4_239
+  - first:
+      213: 5357567388311633236
+    second: skeleton-atlas-v4_240
+  - first:
+      213: -374806474324111627
+    second: skeleton-atlas-v4_241
+  - first:
+      213: 5046943159302791360
+    second: skeleton-atlas-v4_242
+  - first:
+      213: 9080176913203014783
+    second: skeleton-atlas-v4_243
+  - first:
+      213: -9218336187172051368
+    second: skeleton-atlas-v4_244
+  - first:
+      213: 3317718583853198268
+    second: skeleton-atlas-v4_245
+  - first:
+      213: 6808921929373825797
+    second: skeleton-atlas-v4_246
+  - first:
+      213: -165947694100551229
+    second: skeleton-atlas-v4_247
+  - first:
+      213: -7886679091349055971
+    second: skeleton-atlas-v4_248
+  - first:
+      213: 3704827858671761947
+    second: skeleton-atlas-v4_249
+  - first:
+      213: 3017208339851402240
+    second: skeleton-atlas-v4_250
+  - first:
+      213: -831611520956333533
+    second: skeleton-atlas-v4_251
+  - first:
+      213: 7936864791325338203
+    second: skeleton-atlas-v4_252
+  - first:
+      213: 640579281000479455
+    second: skeleton-atlas-v4_253
+  - first:
+      213: -3213779071678288937
+    second: skeleton-atlas-v4_254
+  - first:
+      213: -4435466845419697886
+    second: skeleton-atlas-v4_255
+  - first:
+      213: -1952126839347202731
+    second: skeleton-atlas-v4_256
+  - first:
+      213: 1774583755138525811
+    second: skeleton-atlas-v4_257
+  - first:
+      213: 6137627113120967902
+    second: skeleton-atlas-v4_258
+  - first:
+      213: -7874083576136058646
+    second: skeleton-atlas-v4_259
+  - first:
+      213: -2519266629221779242
+    second: skeleton-atlas-v4_260
+  - first:
+      213: -5677363424754969680
+    second: skeleton-atlas-v4_261
+  - first:
+      213: 6610542338904102520
+    second: skeleton-atlas-v4_262
+  - first:
+      213: 8618401936528446131
+    second: skeleton-atlas-v4_263
+  - first:
+      213: 1940735001874263658
+    second: skeleton-atlas-v4_264
+  - first:
+      213: 6341986045276622503
+    second: skeleton-atlas-v4_265
+  - first:
+      213: -4833468381931232966
+    second: skeleton-atlas-v4_266
+  - first:
+      213: 4008389815318844706
+    second: skeleton-atlas-v4_267
+  - first:
+      213: -905186526673171577
+    second: skeleton-atlas-v4_268
+  - first:
+      213: 6299793754918498291
+    second: skeleton-atlas-v4_269
+  - first:
+      213: 1660859319120393612
+    second: skeleton-atlas-v4_270
+  - first:
+      213: -1706602407877606026
+    second: skeleton-atlas-v4_271
+  - first:
+      213: -6704534463247732451
+    second: skeleton-atlas-v4_272
+  - first:
+      213: -5128086491778680331
+    second: skeleton-atlas-v4_273
+  - first:
+      213: -1659424113679827772
+    second: skeleton-atlas-v4_274
+  - first:
+      213: -409674892089593760
+    second: skeleton-atlas-v4_275
+  - first:
+      213: 102401187032850200
+    second: skeleton-atlas-v4_276
+  - first:
+      213: 2513532160699592622
+    second: skeleton-atlas-v4_277
+  - first:
+      213: -3949259562588977049
+    second: skeleton-atlas-v4_278
+  - first:
+      213: -16044401664530850
+    second: skeleton-atlas-v4_279
+  - first:
+      213: 6436232876878572712
+    second: skeleton-atlas-v4_280
+  - first:
+      213: -8218301805427300470
+    second: skeleton-atlas-v4_281
+  - first:
+      213: 8287971433545242143
+    second: skeleton-atlas-v4_282
+  - first:
+      213: 3181369340810254833
+    second: skeleton-atlas-v4_283
+  - first:
+      213: -3504145307898343412
+    second: skeleton-atlas-v4_284
+  - first:
+      213: 8616722954689977181
+    second: skeleton-atlas-v4_285
+  - first:
+      213: 2364542499119604494
+    second: skeleton-atlas-v4_286
+  - first:
+      213: 5947931489094026887
+    second: skeleton-atlas-v4_287
+  - first:
+      213: 8647368197979253165
+    second: skeleton-atlas-v4_288
+  - first:
+      213: -5772143891835153680
+    second: skeleton-atlas-v4_289
+  - first:
+      213: 4524462585453535332
+    second: skeleton-atlas-v4_290
+  - first:
+      213: -6160836332949974596
+    second: skeleton-atlas-v4_291
+  - first:
+      213: 8392926272382541737
+    second: skeleton-atlas-v4_292
+  - first:
+      213: 6801408904235145659
+    second: skeleton-atlas-v4_293
+  - first:
+      213: 1931255649916814846
+    second: skeleton-atlas-v4_294
+  - first:
+      213: 1193793816218795786
+    second: skeleton-atlas-v4_295
+  - first:
+      213: 6810283583494053599
+    second: skeleton-atlas-v4_296
+  - first:
+      213: -281766708196622751
+    second: skeleton-atlas-v4_297
+  - first:
+      213: 5755854845569885968
+    second: skeleton-atlas-v4_298
+  - first:
+      213: -8930185433606114957
+    second: skeleton-atlas-v4_299
+  - first:
+      213: 6398833068513158997
+    second: skeleton-atlas-v4_300
+  - first:
+      213: 2189335380481258814
+    second: skeleton-atlas-v4_301
+  - first:
+      213: -7198355334734102516
+    second: skeleton-atlas-v4_302
+  - first:
+      213: 2923320692397803240
+    second: skeleton-atlas-v4_303
+  - first:
+      213: 7373464704996080540
+    second: skeleton-atlas-v4_304
+  - first:
+      213: 7470152189508613542
+    second: skeleton-atlas-v4_305
+  - first:
+      213: -838645859564567875
+    second: skeleton-atlas-v4_306
+  - first:
+      213: 6861021656998071923
+    second: skeleton-atlas-v4_307
+  - first:
+      213: -4918172446550428386
+    second: skeleton-atlas-v4_308
+  - first:
+      213: -8578623020331349053
+    second: skeleton-atlas-v4_309
+  - first:
+      213: -8468893084768750882
+    second: skeleton-atlas-v4_310
+  - first:
+      213: 6589262925660447723
+    second: skeleton-atlas-v4_311
+  - first:
+      213: -3221230182420057371
+    second: skeleton-atlas-v4_312
+  - first:
+      213: -4419054522713275171
+    second: skeleton-atlas-v4_313
+  - first:
+      213: 4179626510487919947
+    second: skeleton-atlas-v4_314
+  - first:
+      213: 6489807973347822393
+    second: skeleton-atlas-v4_315
+  - first:
+      213: 6217969045486839328
+    second: skeleton-atlas-v4_316
+  - first:
+      213: 7044902939998594492
+    second: skeleton-atlas-v4_317
+  - first:
+      213: 1688702443574538211
+    second: skeleton-atlas-v4_318
+  - first:
+      213: -723171038331180252
+    second: skeleton-atlas-v4_319
+  - first:
+      213: -8688833714423234974
+    second: skeleton-atlas-v4_320
+  - first:
+      213: -4079328650835957241
+    second: skeleton-atlas-v4_321
+  - first:
+      213: -204094870758751666
+    second: skeleton-atlas-v4_322
+  - first:
+      213: 6264661022144287413
+    second: skeleton-atlas-v4_323
+  - first:
+      213: 798505558388090559
+    second: skeleton-atlas-v4_324
+  - first:
+      213: -1081433037194843550
+    second: skeleton-atlas-v4_325
+  - first:
+      213: -4071964764394552609
+    second: skeleton-atlas-v4_326
+  - first:
+      213: 8724185058679472402
+    second: skeleton-atlas-v4_327
+  - first:
+      213: 326777646214938066
+    second: skeleton-atlas-v4_328
+  - first:
+      213: -4158483859495151079
+    second: skeleton-atlas-v4_329
+  - first:
+      213: 1616198393076411461
+    second: skeleton-atlas-v4_330
+  - first:
+      213: 2717006852529323193
+    second: skeleton-atlas-v4_331
+  - first:
+      213: -3036615789266350462
+    second: skeleton-atlas-v4_332
+  - first:
+      213: -504620103207156646
+    second: skeleton-atlas-v4_333
+  - first:
+      213: 5460317728277234975
+    second: skeleton-atlas-v4_334
+  - first:
+      213: -5339574693119046928
+    second: skeleton-atlas-v4_335
+  - first:
+      213: 4142001910631140536
+    second: skeleton-atlas-v4_336
+  - first:
+      213: -4718082936277801596
+    second: skeleton-atlas-v4_337
+  - first:
+      213: -6102879945525615216
+    second: skeleton-atlas-v4_338
+  - first:
+      213: 6831339150869957406
+    second: skeleton-atlas-v4_339
+  - first:
+      213: -2795920023304082586
+    second: skeleton-atlas-v4_340
+  - first:
+      213: 4216806424274501818
+    second: skeleton-atlas-v4_341
+  - first:
+      213: -2865303544526517711
+    second: skeleton-atlas-v4_342
+  - first:
+      213: 753014282961171965
+    second: skeleton-atlas-v4_343
+  - first:
+      213: -9070636451126241260
+    second: skeleton-atlas-v4_344
+  - first:
+      213: 8404792760697899108
+    second: skeleton-atlas-v4_345
+  - first:
+      213: 1036374018584413743
+    second: skeleton-atlas-v4_346
+  - first:
+      213: -6429062844857749031
+    second: skeleton-atlas-v4_347
+  - first:
+      213: -1099758476663162221
+    second: skeleton-atlas-v4_348
+  - first:
+      213: 2939729579384725092
+    second: skeleton-atlas-v4_349
+  - first:
+      213: 7501693663835442122
+    second: skeleton-atlas-v4_350
+  - first:
+      213: -6982605346850918933
+    second: skeleton-atlas-v4_351
+  - first:
+      213: 8496708226926052944
+    second: skeleton-atlas-v4_352
+  - first:
+      213: 7719245033607588874
+    second: skeleton-atlas-v4_353
+  - first:
+      213: -8144308689389998286
+    second: skeleton-atlas-v4_354
+  - first:
+      213: 968937097445828843
+    second: skeleton-atlas-v4_355
+  - first:
+      213: 5152569487823549797
+    second: skeleton-atlas-v4_356
+  - first:
+      213: -1539174996953489295
+    second: skeleton-atlas-v4_357
+  - first:
+      213: -7647039712655562957
+    second: skeleton-atlas-v4_358
+  - first:
+      213: -6975449850427631283
+    second: skeleton-atlas-v4_359
+  - first:
+      213: 1720407572076605578
+    second: skeleton-atlas-v4_360
+  - first:
+      213: -6222420471986608670
+    second: skeleton-atlas-v4_361
+  - first:
+      213: 1899766582465866847
+    second: skeleton-atlas-v4_362
+  - first:
+      213: -8862967532332400272
+    second: skeleton-atlas-v4_363
+  - first:
+      213: 7073923643502288766
+    second: skeleton-atlas-v4_364
+  - first:
+      213: -7406809007279403917
+    second: skeleton-atlas-v4_365
+  - first:
+      213: 3457216228516077244
+    second: skeleton-atlas-v4_366
+  - first:
+      213: -6992759126567859142
+    second: skeleton-atlas-v4_367
+  - first:
+      213: 1677403486734660324
+    second: skeleton-atlas-v4_368
+  - first:
+      213: -6022855412670602046
+    second: skeleton-atlas-v4_369
+  - first:
+      213: -69071481447521937
+    second: skeleton-atlas-v4_370
+  - first:
+      213: 4092691282442184618
+    second: skeleton-atlas-v4_371
+  - first:
+      213: 706862133163184902
+    second: skeleton-atlas-v4_372
+  - first:
+      213: 4088333598730694754
+    second: skeleton-atlas-v4_373
+  - first:
+      213: -3258531707013738976
+    second: skeleton-atlas-v4_374
+  - first:
+      213: -6818873325380084456
+    second: skeleton-atlas-v4_375
+  - first:
+      213: -4618163878634882340
+    second: skeleton-atlas-v4_376
+  - first:
+      213: -6070318650086517131
+    second: skeleton-atlas-v4_377
+  - first:
+      213: -5474379707867599316
+    second: skeleton-atlas-v4_378
+  - first:
+      213: 4367223224255676872
+    second: skeleton-atlas-v4_379
+  - first:
+      213: -1341804633106190411
+    second: skeleton-atlas-v4_380
+  - first:
+      213: -7855839766290763437
+    second: skeleton-atlas-v4_381
+  - first:
+      213: 2754255780848838885
+    second: skeleton-atlas-v4_382
+  - first:
+      213: -4316809110844433639
+    second: skeleton-atlas-v4_383
+  - first:
+      213: -5228318178965815902
+    second: skeleton-atlas-v4_384
+  - first:
+      213: 4536208901132482371
+    second: skeleton-atlas-v4_385
+  - first:
+      213: 2620505344657465373
+    second: skeleton-atlas-v4_386
+  - first:
+      213: 3920469715966318044
+    second: skeleton-atlas-v4_387
+  - first:
+      213: -8783921750601258618
+    second: skeleton-atlas-v4_388
+  - first:
+      213: -1505575019338530862
+    second: skeleton-atlas-v4_389
+  - first:
+      213: -5254396587842659000
+    second: skeleton-atlas-v4_390
+  - first:
+      213: 8255141138257800152
+    second: skeleton-atlas-v4_391
+  - first:
+      213: 4386766052040103050
+    second: skeleton-atlas-v4_392
+  - first:
+      213: 6446929516191425616
+    second: skeleton-atlas-v4_393
+  - first:
+      213: 5942396469283177939
+    second: skeleton-atlas-v4_394
+  - first:
+      213: -1016978086976042006
+    second: skeleton-atlas-v4_395
+  - first:
+      213: -8694527710216975816
+    second: skeleton-atlas-v4_396
+  - first:
+      213: -5396199612854530150
+    second: skeleton-atlas-v4_397
+  - first:
+      213: -7037075165915447875
+    second: skeleton-atlas-v4_398
+  - first:
+      213: 375380565540944421
+    second: skeleton-atlas-v4_399
+  - first:
+      213: 2800643335568476145
+    second: skeleton-atlas-v4_400
+  - first:
+      213: 2507480954690888983
+    second: skeleton-atlas-v4_401
+  - first:
+      213: 747338588838579634
+    second: skeleton-atlas-v4_402
+  - first:
+      213: 7738602989820878968
+    second: skeleton-atlas-v4_403
+  - first:
+      213: 4204952543257680336
+    second: skeleton-atlas-v4_404
+  - first:
+      213: 3361493732398225340
+    second: skeleton-atlas-v4_405
+  - first:
+      213: 6861841207248247571
+    second: skeleton-atlas-v4_406
+  - first:
+      213: -826091507158508864
+    second: skeleton-atlas-v4_407
+  - first:
+      213: -7245109500699749148
+    second: skeleton-atlas-v4_408
+  - first:
+      213: 7816272819802204803
+    second: skeleton-atlas-v4_409
+  - first:
+      213: 4175189845656428013
+    second: skeleton-atlas-v4_410
+  - first:
+      213: 4829644309818427990
+    second: skeleton-atlas-v4_411
+  - first:
+      213: -4434357122395092710
+    second: skeleton-atlas-v4_412
+  - first:
+      213: -4495818382801927936
+    second: skeleton-atlas-v4_413
+  - first:
+      213: -3898523364000335331
+    second: skeleton-atlas-v4_414
+  - first:
+      213: 1870149966520128546
+    second: skeleton-atlas-v4_415
+  - first:
+      213: -2547147322466379200
+    second: skeleton-atlas-v4_416
+  - first:
+      213: 67915847754446584
+    second: skeleton-atlas-v4_417
+  - first:
+      213: -326432164151099310
+    second: skeleton-atlas-v4_418
+  - first:
+      213: 2072794183430843472
+    second: skeleton-atlas-v4_419
+  - first:
+      213: 3458012227956591960
+    second: skeleton-atlas-v4_420
+  - first:
+      213: 7976493036630236940
+    second: skeleton-atlas-v4_421
+  - first:
+      213: -3093337109201411596
+    second: skeleton-atlas-v4_422
+  - first:
+      213: -4537088021693732213
+    second: skeleton-atlas-v4_423
+  - first:
+      213: -2734562179212022304
+    second: skeleton-atlas-v4_424
+  - first:
+      213: 7631163689112206354
+    second: skeleton-atlas-v4_425
+  - first:
+      213: -6738322832416999157
+    second: skeleton-atlas-v4_426
+  - first:
+      213: -3551589872887782093
+    second: skeleton-atlas-v4_427
+  - first:
+      213: 8955783837847227381
+    second: skeleton-atlas-v4_428
+  - first:
+      213: 5061698338053421539
+    second: skeleton-atlas-v4_429
+  - first:
+      213: 8173672674384794751
+    second: skeleton-atlas-v4_430
+  - first:
+      213: -6745151387861052781
+    second: skeleton-atlas-v4_431
+  - first:
+      213: 1670277257541876101
+    second: skeleton-atlas-v4_432
+  - first:
+      213: 8038452079408945929
+    second: skeleton-atlas-v4_433
+  - first:
+      213: -7858253309469958487
+    second: skeleton-atlas-v4_434
+  - first:
+      213: 188976157007059597
+    second: skeleton-atlas-v4_435
+  - first:
+      213: -115675148183578485
+    second: skeleton-atlas-v4_436
+  - first:
+      213: 4897812196259694762
+    second: skeleton-atlas-v4_437
+  - first:
+      213: -6251855461035723942
+    second: skeleton-atlas-v4_438
+  - first:
+      213: -7081460858759732833
+    second: skeleton-atlas-v4_439
+  - first:
+      213: -5466426187314456543
+    second: skeleton-atlas-v4_440
+  - first:
+      213: -6607561906131307347
+    second: skeleton-atlas-v4_441
+  - first:
+      213: -603454723592783040
+    second: skeleton-atlas-v4_442
+  - first:
+      213: 1257150018829896332
+    second: skeleton-atlas-v4_443
+  - first:
+      213: -7527782206984206509
+    second: skeleton-atlas-v4_444
+  - first:
+      213: -7071929693981514883
+    second: skeleton-atlas-v4_445
+  - first:
+      213: -2659285083336535797
+    second: skeleton-atlas-v4_446
+  - first:
+      213: -6002432099997805673
+    second: skeleton-atlas-v4_447
+  - first:
+      213: -1829666318939445428
+    second: skeleton-atlas-v4_448
+  - first:
+      213: 6639351594223194969
+    second: skeleton-atlas-v4_449
+  - first:
+      213: -4917967110774731120
+    second: skeleton-atlas-v4_450
+  - first:
+      213: -775259567597576820
+    second: skeleton-atlas-v4_451
+  - first:
+      213: -4909169368335120785
+    second: skeleton-atlas-v4_452
+  - first:
+      213: 2667413796846083717
+    second: skeleton-atlas-v4_453
+  - first:
+      213: 4274334592511838143
+    second: skeleton-atlas-v4_454
+  - first:
+      213: 6403482253807280987
+    second: skeleton-atlas-v4_455
+  - first:
+      213: 3759076203462143781
+    second: skeleton-atlas-v4_456
+  - first:
+      213: 1043198440404395653
+    second: skeleton-atlas-v4_457
+  - first:
+      213: 7919516530670149509
+    second: skeleton-atlas-v4_458
+  - first:
+      213: -4351572500808738815
+    second: skeleton-atlas-v4_459
+  - first:
+      213: -777976836888379527
+    second: skeleton-atlas-v4_460
+  - first:
+      213: -6568089960280452085
+    second: skeleton-atlas-v4_461
+  - first:
+      213: -3948557512336323405
+    second: skeleton-atlas-v4_462
+  - first:
+      213: -7066489720016266009
+    second: skeleton-atlas-v4_463
+  - first:
+      213: -2856537142537902919
+    second: skeleton-atlas-v4_464
+  - first:
+      213: 6700331172096022322
+    second: skeleton-atlas-v4_465
+  - first:
+      213: -6095021134508830982
+    second: skeleton-atlas-v4_466
+  - first:
+      213: -735478279211468331
+    second: skeleton-atlas-v4_467
+  - first:
+      213: -2785074319844730405
+    second: skeleton-atlas-v4_468
+  - first:
+      213: 6449849720051701178
+    second: skeleton-atlas-v4_469
+  - first:
+      213: -5024649920432576100
+    second: skeleton-atlas-v4_470
+  - first:
+      213: 8394380433586496079
+    second: skeleton-atlas-v4_471
+  - first:
+      213: -2301846873678716798
+    second: skeleton-atlas-v4_472
+  - first:
+      213: 4379823405546821739
+    second: skeleton-atlas-v4_473
+  - first:
+      213: 1407452890272592924
+    second: skeleton-atlas-v4_474
+  - first:
+      213: -7769371565166544686
+    second: skeleton-atlas-v4_475
+  - first:
+      213: 4084632733487607502
+    second: skeleton-atlas-v4_476
+  - first:
+      213: -6075773464530489727
+    second: skeleton-atlas-v4_477
+  - first:
+      213: -3824315233262786330
+    second: skeleton-atlas-v4_478
+  - first:
+      213: 5447356087753394993
+    second: skeleton-atlas-v4_479
+  - first:
+      213: -61137237781842098
+    second: skeleton-atlas-v4_480
+  - first:
+      213: -2355407634935377142
+    second: skeleton-atlas-v4_481
+  - first:
+      213: -8064463070126863300
+    second: skeleton-atlas-v4_482
+  - first:
+      213: -5887587710364412926
+    second: skeleton-atlas-v4_483
+  - first:
+      213: -1910434016106344180
+    second: skeleton-atlas-v4_484
+  - first:
+      213: -997076655307878254
+    second: skeleton-atlas-v4_485
+  - first:
+      213: 7312926648978358831
+    second: skeleton-atlas-v4_486
+  - first:
+      213: 5864283473905145981
+    second: skeleton-atlas-v4_487
+  - first:
+      213: 5290046010501005985
+    second: skeleton-atlas-v4_488
+  - first:
+      213: -8840857542004278693
+    second: skeleton-atlas-v4_489
+  - first:
+      213: 5106371126889350192
+    second: skeleton-atlas-v4_490
+  - first:
+      213: -7822985630660179298
+    second: skeleton-atlas-v4_491
+  - first:
+      213: 5928098179611542158
+    second: skeleton-atlas-v4_492
+  - first:
+      213: -6882215689044203992
+    second: skeleton-atlas-v4_493
+  - first:
+      213: 2949617559685303835
+    second: skeleton-atlas-v4_494
+  - first:
+      213: -6294776083893476504
+    second: skeleton-atlas-v4_495
+  - first:
+      213: -6013481311554833131
+    second: skeleton-atlas-v4_496
+  - first:
+      213: 3542663484616391147
+    second: skeleton-atlas-v4_497
+  - first:
+      213: -2784631684358616659
+    second: skeleton-atlas-v4_498
+  - first:
+      213: -4780531655027988279
+    second: skeleton-atlas-v4_499
+  - first:
+      213: -6718546964948290801
+    second: skeleton-atlas-v4_500
+  - first:
+      213: 2284484538321454207
+    second: skeleton-atlas-v4_501
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skeleton-idle-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7208447bcc3e6dd9d125308755a14f2
+      internalID: 993864142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-idle-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe0a896562a0896debd7fd83fa40010
+      internalID: 715361310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-idle-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824f8b790b037e796384af5369a60192
+      internalID: 122144512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-idle-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc3dc58c1947a8f9379b74a9d6420688
+      internalID: 1481795714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-idle-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c1979f5b4adcc45a6eb125bb6469522
+      internalID: 1805195338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-idle-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2240
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a92fcbda8a2ab36fb1e5173e008713b7
+      internalID: 373957781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-happy-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58eb5ad9535ed13d01807f60c92a9abc
+      internalID: -192442120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-happy-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6edeecaea08c9ed4c1af1b287c8206e
+      internalID: 1654102475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-happy-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127666229cd7bd65b09d109d58cbf4c6
+      internalID: 1873592086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-happy-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d582dc10d3da1dfcea42eec883feee2d
+      internalID: 732596970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-happy-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b76b56582fe5133a5c76dcd4b80d4f4
+      internalID: 9169876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-happy-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1920
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b38ea42e31d20eda402f58409fd2580
+      internalID: -100367996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-cry-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4e60dfbea71bc7db1f4909ba87adfc
+      internalID: 33566030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-cry-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e08a221f6a3c55548aa153c4fe21a0
+      internalID: 1832007428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-cry-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31875e17c4572243239fbcbc4fffba9d
+      internalID: -1999335779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-cry-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24533e87cb05561633ee2624e3ecf633
+      internalID: -1878155705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-cry-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71ff9d4fd369145a44cdd54c0178458d
+      internalID: 1111847170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-cry-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1600
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8150735671f94a7402b37e80ef1c2bd
+      internalID: -1057460275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 436e05ab10813222555bd26cc44be135
+      internalID: -538838168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 524ee558df8f0a3f9aa4636a075c25d9
+      internalID: 1393260145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e54d6b8d30469ebde065fd9f49db4af
+      internalID: 1197285294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8aec6723cfe6f724ce6c37eff22cca5
+      internalID: 687935633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82e251c1578e5478436b764aec24ff1e
+      internalID: 1839410247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd7aed27443dccb9064f73958b89989
+      internalID: 1305907159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd1edc89202badf4155f446a9fd87717
+      internalID: -1710935761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-walk-7
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1280
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90d6b854c1339c938b67955c2fa50154
+      internalID: -1679122053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-attack-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92c15ca6a93e6b95cb409ed0ad0cb6ee
+      internalID: 339757737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-attack-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a399f6b4799bf31f2444790882fe8cd
+      internalID: -1188074649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-attack-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daabfb4b45068aa52c6713b7c9af28e5
+      internalID: -1552042525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-attack-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714a34f85264941dec6ee1b09667c48b
+      internalID: -657635855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-attack-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88c01d6c335a6717e8f2f95d592a72c2
+      internalID: -591207992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-attack-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db4f39181b8ded71d40ad94e0d1de88
+      internalID: 861082711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-jump-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 442f66a86fc8a2fef057912d8a8ebb0a
+      internalID: 195114169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-jump-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 827125b0aa85fe14112f197979e5f6cb
+      internalID: 577575480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-jump-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc6152f2c536fb96d47ca5317c7a04e7
+      internalID: -768444917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-jump-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: facc148ecf04f424cf382196f659ca55
+      internalID: -298512564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-jump-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04e9455cca34228b4447d610e1d89b1d
+      internalID: -1814310586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-jump-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177a6544640a51db7140ecb3e7c946dd
+      internalID: -1774656266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3016e5396fef6ebb6b7db0b0d9122520
+      internalID: -1403302862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdbfa87e955f531caf4e214503658325
+      internalID: 911586239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9befc67674be6e02a2cb3a124d91749
+      internalID: -1974912337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a035765bd4c72307701ab374a1b6795
+      internalID: 202891382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e82f0d4626e57f6c1273888b27755ac
+      internalID: -1961888080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ffca8adc932f104781e62555ef3786
+      internalID: 1492162183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1012327fe92abef87e5fa8973a96e42
+      internalID: 1748015194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-hit-7
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca80ab4b6d4e9f245ed0ad5eec229d2f
+      internalID: 442332821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 521d9c97f8ce78bbbf13b4178e4c3631
+      internalID: 2009128289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb018f2239fa83274a8ec24e04c699a0
+      internalID: -2098732104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 567084d21a7b8551afe86173cc5986b2
+      internalID: 1121512574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1359708e9ef28317264ad0a9ddd93bab
+      internalID: -1029122573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f63dd025d9f507deb07867415aef049b
+      internalID: 188597228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0de27c6da8eb93a851187664efdb733e
+      internalID: -46455579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04d2222750db5fe0ad5d87f06048b006
+      internalID: -1499641703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton-death-7
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e8c6efdc1f92eb8d9a5fa35893c22a
+      internalID: 771352359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a494cdf8b0cc8c840bb173c89a6d4b88
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      skeleton-attack-0: 339757737
+      skeleton-attack-1: -1188074649
+      skeleton-attack-2: -1552042525
+      skeleton-attack-3: -657635855
+      skeleton-attack-4: -591207992
+      skeleton-attack-5: 861082711
+      skeleton-cry-0: 33566030
+      skeleton-cry-1: 1832007428
+      skeleton-cry-2: -1999335779
+      skeleton-cry-3: -1878155705
+      skeleton-cry-4: 1111847170
+      skeleton-cry-5: -1057460275
+      skeleton-death-0: 2009128289
+      skeleton-death-1: -2098732104
+      skeleton-death-2: 1121512574
+      skeleton-death-3: -1029122573
+      skeleton-death-4: 188597228
+      skeleton-death-5: -46455579
+      skeleton-death-6: -1499641703
+      skeleton-death-7: 771352359
+      skeleton-happy-0: -192442120
+      skeleton-happy-1: 1654102475
+      skeleton-happy-2: 1873592086
+      skeleton-happy-3: 732596970
+      skeleton-happy-4: 9169876
+      skeleton-happy-5: -100367996
+      skeleton-hit-0: -1403302862
+      skeleton-hit-1: 911586239
+      skeleton-hit-2: -1974912337
+      skeleton-hit-3: 202891382
+      skeleton-hit-4: -1961888080
+      skeleton-hit-5: 1492162183
+      skeleton-hit-6: 1748015194
+      skeleton-hit-7: 442332821
+      skeleton-idle-0: 993864142
+      skeleton-idle-1: 715361310
+      skeleton-idle-2: 122144512
+      skeleton-idle-3: 1481795714
+      skeleton-idle-4: 1805195338
+      skeleton-idle-5: 373957781
+      skeleton-jump-0: 195114169
+      skeleton-jump-1: 577575480
+      skeleton-jump-2: -768444917
+      skeleton-jump-3: -298512564
+      skeleton-jump-4: -1814310586
+      skeleton-jump-5: -1774656266
+      skeleton-walk-0: -538838168
+      skeleton-walk-1: 1393260145
+      skeleton-walk-2: 1197285294
+      skeleton-walk-3: 687935633
+      skeleton-walk-4: 1839410247
+      skeleton-walk-5: 1305907159
+      skeleton-walk-6: -1710935761
+      skeleton-walk-7: -1679122053
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 430490
+  packageName: Little Monsters - Character Pack 01
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Little Monsters/Character Pack 1/Source/skeleton/skeleton-atlas-v4.png
+  uploadId: 1053994

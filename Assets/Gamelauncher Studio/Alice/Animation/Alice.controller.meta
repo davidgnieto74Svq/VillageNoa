@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 18ba6d93eae4e464a91f7df696ca7d6e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 411554
+  packageName: Alice 2D Animated Spine Character
+  packageVersion: 1.0
+  assetPath: Assets/Gamelauncher Studio/Alice/Animation/Alice.controller
+  uploadId: 1005998
