@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Power-up de armadura: al cogerla, el héroe es invencible unos segundos
+// Power-up de armadura: al cogerla, los enemigos y los pinchos no le hacen daño unos segundos
 // (brilla en dorado y los malos que toca desaparecen). Flota y late para que se vea bien.
 [RequireComponent(typeof(Collider2D))]
 public class ArmorPickup : MonoBehaviour

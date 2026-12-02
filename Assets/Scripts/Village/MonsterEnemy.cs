@@ -150,8 +150,26 @@ public class MonsterEnemy : MonoBehaviour
         }
 
         bool blocked = hero.TakeHit(transform.position);
-        // Si el escudo lo para, el malo rebota hacia atrás
-        if (blocked) transform.position += Vector3.right * -direction * 0.8f;
+        // Si el escudo lo para, el malo rebota alejándose del héroe
+        if (blocked) BounceAwayFrom(hero.transform.position.x);
+    }
+
+    // Los del suelo no rebotan si chocarían con una pared o se quedarían sin suelo debajo
+    private void BounceAwayFrom(float heroX)
+    {
+        const float distance = 0.8f;
+        float away = transform.position.x >= heroX ? 1f : -1f;
+
+        if (behaviour != Behaviour.Fly)
+        {
+            Bounds b = body.bounds;
+            Vector2 edge = new Vector2(b.center.x + away * (b.extents.x + distance), b.min.y + 0.1f);
+            bool groundThere = Physics2D.Raycast(edge, Vector2.down, 0.6f, groundLayers);
+            bool wallThere = Physics2D.Raycast(b.center, Vector2.right * away, b.extents.x + distance, groundLayers);
+            if (!groundThere || wallThere) return;
+        }
+
+        transform.position += Vector3.right * away * distance;
     }
 
     // La llaman las armas y la espada del héroe

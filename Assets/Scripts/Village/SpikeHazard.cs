@@ -1,6 +1,7 @@
 using UnityEngine;
 
-// Pinchos: si Noah los toca, pierde un corazón (o el escudo, si lo lleva).
+// Pinchos: si Noah los toca, pierde un trozo de vida (o un golpe del escudo, si lo lleva).
+// La armadura protege de ellos.
 [RequireComponent(typeof(Collider2D))]
 public class SpikeHazard : MonoBehaviour
 {

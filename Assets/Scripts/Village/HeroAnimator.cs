@@ -77,10 +77,13 @@ public class HeroAnimator : MonoBehaviour
         bool armored = player.IsArmored;
         float pulse = 0.5f + 0.5f * Mathf.Sin(Time.time * 10f);
         skeleton.Skeleton.SetColor(armored ? Color.Lerp(Color.white, armorColor, pulse) : Color.white);
-        meshRenderer.enabled = armored || player.IsDead || !player.IsInvulnerable || Mathf.Repeat(Time.time * 12f, 1f) > 0.35f;
+        meshRenderer.enabled = !player.IsHidden && (armored || player.IsDead || player.IsDown || !player.IsInvulnerable || Mathf.Repeat(Time.time * 12f, 1f) > 0.35f);
 
-        if (player.IsDead)
+        if (player.IsDead || player.IsDown)
         {
+            // Al reaparecer no repite la animación del golpe
+            lastHurt = player.HurtCount;
+            actionUntil = 0f;
             skeleton.timeScale = 1f;
             Play(withShield ? hero.deadShield : hero.dead, false);
             return;

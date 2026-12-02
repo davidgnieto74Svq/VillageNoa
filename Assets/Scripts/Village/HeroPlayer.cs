@@ -9,12 +9,14 @@ using UnityEngine.InputSystem;
 //  - Espacio (botón A del mando): saltar. Si se suelta pronto, salta menos.
 //  - Tecla S (botón Y del mando): espadazo con su espada. No se gasta nunca.
 //  - Tecla A (botón X del mando): lanzar el arma que ha cogido (tiene unos pocos usos).
+//    Si no lleva ninguna, da un espadazo con su espada.
 // El escudo se recoge: cada escudo aguanta un golpe; si coge otro, se hace más grande.
-// La armadura (power-up) le hace invencible unos segundos.
+// La armadura (power-up) le protege de los enemigos y los pinchos unos segundos (no de los barrancos).
 // Vida: tiene varios corazones y cada corazón es una barra que aguanta varios golpes.
 // Al vaciarse la barra pierde un corazón (y la barra se llena otra vez). Sin corazones, fin.
-// Si cae a un barranco cuenta como un golpe y vuelve unos metros antes, parado un momento,
-// para poder coger carrerilla y saltarlo.
+// Al perder un corazón se queda caído, suena y reaparece a los 2 segundos un poco antes.
+// Si cae a un barranco cuenta como un golpe y también reaparece a los 2 segundos antes del borde,
+// parado un momento, para poder coger carrerilla y saltarlo.
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(CapsuleCollider2D))]
 public class HeroPlayer : MonoBehaviour
@@ -25,6 +27,8 @@ public class HeroPlayer : MonoBehaviour
     [SerializeField] private float maxSpeed = 10f;
     // Metros que tarda en llegar a la velocidad máxima
     [SerializeField] private float metersToMaxSpeed = 1500f;
+    // Todas las velocidades de andar se multiplican por esto (menos de 1 = más lento y más fácil)
+    [SerializeField] private float speedMultiplier = 0.8f;
     // Con la flecha derecha va esto más rápido
     [SerializeField] private float fastMultiplier = 1.5f;
     // Velocidad al retroceder con la flecha izquierda
@@ -55,8 +59,10 @@ public class HeroPlayer : MonoBehaviour
     [SerializeField] private float invulnerableTime = 1.3f;
     // Si cae por debajo de esta altura, ha caído a un hueco
     [SerializeField] private float fallLimit = -12f;
-    // Al caer a un barranco vuelve esta distancia antes del borde (para coger carrerilla)
+    // Al perder un corazón o caer a un barranco vuelve esta distancia antes
     [SerializeField] private float respawnDistance = 4f;
+    // Segundos que tarda en reaparecer
+    [SerializeField] private float respawnDelay = 2f;
 
     [Header("Espada (no se gasta)")]
     [SerializeField] private float swordCooldown = 0.35f;
@@ -101,8 +107,12 @@ public class HeroPlayer : MonoBehaviour
     public bool IsGrounded { get; private set; }
     public bool IsCrouching { get; private set; }
     public bool IsDead { get; private set; }
+    // Ha perdido un corazón (o ha caído a un barranco) y espera para reaparecer
+    public bool IsDown { get; private set; }
+    // Mientras espera tras caer a un barranco no se le ve
+    public bool IsHidden { get; private set; }
     public bool IsInvulnerable => Time.time < invulnerableUntil;
-    // Armadura: mientras dura no le hacen daño y los malos que toca desaparecen
+    // Armadura: mientras dura los enemigos y los pinchos no le hacen daño, y los malos que toca desaparecen
     public bool IsArmored => Time.time < armorUntil;
     public float ArmorTimeLeft => Mathf.Max(0f, armorUntil - Time.time);
     // 1 = mira a la derecha, -1 = a la izquierda
@@ -129,7 +139,9 @@ public class HeroPlayer : MonoBehaviour
     float invulnerableUntil;
     float armorUntil;
     float stunnedUntil;
-    // Después de caer a un barranco espera parado un momento (o hasta que se pulse algo)
+    float reappearAt;
+    AudioClip deathSound;
+    // Después de reaparecer espera parado un momento (o hasta que se pulse algo)
     float waitUntil;
     float lastGroundedTime = -10f;
     float jumpPressedTime = -10f;
@@ -141,6 +153,7 @@ public class HeroPlayer : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         body = GetComponent<CapsuleCollider2D>();
         audioSource = GetComponent<AudioSource>();
+        deathSound = Resources.Load<AudioClip>("Sonidos/muerte");
         rb.freezeRotation = true;
         standSize = body.size;
         standOffset = body.offset;
@@ -161,6 +174,12 @@ public class HeroPlayer : MonoBehaviour
     {
         if (IsDead || Time.timeScale == 0f) return;
 
+        if (IsDown)
+        {
+            if (Time.time >= reappearAt) Reappear();
+            return;
+        }
+
         CheckGround();
         ReadInput();
         UpdateCrouch();
@@ -174,7 +193,7 @@ public class HeroPlayer : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (IsDead) return;
+        if (IsDead || IsDown) return;
 
         // Sin tocar nada corre solo, cada vez más rápido
         float progress = Mathf.Clamp01(Meters / metersToMaxSpeed);
@@ -182,9 +201,10 @@ public class HeroPlayer : MonoBehaviour
         float target = runSpeed;
         if (moveInput > 0.1f) target = runSpeed * fastMultiplier;
         if (moveInput < -0.1f) target = -backSpeed;
+        target *= speedMultiplier;
         if (IsCrouching) target *= crouchMultiplier;
         if (Time.time < stunnedUntil) target *= 0.4f;
-        // Recién vuelto de un barranco: parado hasta que pase un momento o se mueva
+        // Recién reaparecido: parado hasta que pase un momento o se mueva
         if (Time.time < waitUntil && moveInput == 0f) target = 0f;
 
         // No puede retroceder más allá del límite (lo de atrás ya no existe)
@@ -235,7 +255,7 @@ public class HeroPlayer : MonoBehaviour
     public void PressJump()
     {
         jumpPressedTime = Time.time;
-        // Si estaba esperando tras caer a un barranco, ya puede seguir
+        // Si estaba esperando tras reaparecer, ya puede seguir
         waitUntil = 0f;
     }
 
@@ -275,9 +295,10 @@ public class HeroPlayer : MonoBehaviour
     {
         if (IsDead) return;
 
+        // Sin arma para lanzar, se defiende con su espada
         if (Weapon == null)
         {
-            ShowMessage("¡BUSCA UN ARMA!", 1.2f);
+            PressSword();
             return;
         }
 
@@ -294,7 +315,7 @@ public class HeroPlayer : MonoBehaviour
         if (WeaponUses <= 0)
         {
             Weapon = null;
-            ShowMessage("¡SIN ARMA!", 1f);
+            ShowMessage("¡USA LA ESPADA!", 1f);
         }
     }
 
@@ -386,7 +407,7 @@ public class HeroPlayer : MonoBehaviour
         return false;
     }
 
-    // La llama la armadura: unos segundos sin recibir daño
+    // La llama la armadura: unos segundos sin recibir daño de los enemigos ni los pinchos
     public void GiveArmor(float seconds)
     {
         armorUntil = Mathf.Max(armorUntil, Time.time + seconds);
@@ -396,7 +417,7 @@ public class HeroPlayer : MonoBehaviour
     // Devuelve true si el golpe se ha parado (con la armadura o el escudo; el escudo pierde una carga).
     public bool TakeHit(Vector2 fromPosition)
     {
-        if (IsDead) return false;
+        if (IsDead || IsDown) return false;
         if (IsArmored) return true;
         if (IsInvulnerable) return false;
 
@@ -413,7 +434,7 @@ public class HeroPlayer : MonoBehaviour
         }
 
         LoseEnergy();
-        if (IsDead) return false;
+        if (IsDead || IsDown) return false;
 
         // Saltito y un momento más lento
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, 6f);
@@ -426,14 +447,47 @@ public class HeroPlayer : MonoBehaviour
         LoseEnergy();
         if (IsDead) return;
 
-        // Vuelve antes del barranco, con sitio para coger carrerilla y saltar
+        // Va ya antes del barranco, sin verse, para que la cámara no enseñe el vacío
+        GoDown();
+        IsHidden = true;
         transform.position = FindRespawnPoint();
-        rb.linearVelocity = Vector2.zero;
-        waitUntil = Time.time + 0.8f;
-        ShowMessage("¡SALTA EL BARRANCO!", 1.5f);
+        ShowMessage("¡SALTA EL BARRANCO!", respawnDelay);
     }
 
-    // Busca suelo firme unos metros antes del borde por el que cayó
+    // Se queda caído y sin control hasta que reaparece
+    private void GoDown()
+    {
+        if (IsDown) return;
+        IsDown = true;
+        reappearAt = Time.time + respawnDelay;
+        PlaySound(deathSound);
+
+        moveInput = 0f;
+        crouchInput = false;
+        UpdateCrouch();
+        rb.linearVelocity = Vector2.zero;
+        rb.simulated = false;
+    }
+
+    // Reaparece un poco antes, parado un momento y sin que le puedan golpear
+    private void Reappear()
+    {
+        if (!IsHidden) transform.position = FindRespawnPoint();
+        IsDown = false;
+        IsHidden = false;
+        Facing = 1;
+
+        rb.simulated = true;
+        rb.linearVelocity = Vector2.zero;
+        jumpPressedTime = -10f;
+        lastGroundedTime = -10f;
+        stunnedUntil = 0f;
+        waitUntil = Time.time + 0.8f;
+        invulnerableUntil = waitUntil + invulnerableTime;
+        Sparkles.Burst(transform.position + Vector3.up, 24, 0.9f, Color.white);
+    }
+
+    // Busca suelo firme unos metros antes del último sitio seguro
     private Vector3 FindRespawnPoint()
     {
         float backLimit = furthestX - maxBacktrack + 1f;
@@ -470,6 +524,7 @@ public class HeroPlayer : MonoBehaviour
         Energy = hitsPerHeart;
         ShowMessage("¡HAS PERDIDO UN CORAZÓN!", 1.5f);
         Narrator.Say("vida");
+        GoDown();
     }
 
     private void Die()
@@ -480,6 +535,7 @@ public class HeroPlayer : MonoBehaviour
         Energy = 0;
         rb.linearVelocity = Vector2.zero;
         rb.simulated = false;
+        PlaySound(deathSound);
 
         Narrator.Say("gameover");
         GameOver?.Invoke();

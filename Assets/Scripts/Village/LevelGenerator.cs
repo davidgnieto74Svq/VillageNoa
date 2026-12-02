@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
 
 // Genera el nivel sin fin de la aldea. Va construyendo tramos al azar por delante de Noah
@@ -47,12 +48,24 @@ public class LevelGenerator : MonoBehaviour
     [SerializeField] private float removeBehind = 30f;
     // Metros para llegar a la dificultad máxima
     [SerializeField] private float metersToMaxDifficulty = 1500f;
+    // Dificultad con la que empieza el nivel (0 = fácil, 1 = la máxima)
+    [Range(0f, 1f)] [SerializeField] private float minDifficulty = 0f;
+    // Añade los tramos más difíciles (nivel 2)
+    [SerializeField] private bool hardPieces = false;
     // Cada cuántos metros sale un baúl (más o menos)
     [SerializeField] private float metersBetweenChests = 120f;
-    // Cada cuántos metros sale un arma en el suelo (las armas se gastan)
+    // Cada cuántos metros sale un baúl con un arma (las armas se gastan)
     [SerializeField] private float metersBetweenWeapons = 70f;
     // Cada cuántos metros sale una armadura (es un premio poco común)
     [SerializeField] private float metersBetweenArmors = 250f;
+
+    [Header("Nivel siguiente")]
+    // Escena a la que se pasa al llegar a esos metros (vacío = este nivel no tiene fin)
+    [SerializeField] private string nextScene = "Cemetery";
+    [SerializeField] private float metersToNextLevel = 500f;
+    // Mensaje y voz (Resources/Voz) al empezar el nivel (vacío = nada)
+    [SerializeField] private string startMessage = "";
+    [SerializeField] private string startVoice = "";
 
     [Header("Decoración de la aldea (detrás de Noah, sin choques)")]
     [SerializeField] private GameObject[] decorProps;
@@ -74,6 +87,7 @@ public class LevelGenerator : MonoBehaviour
     float playerStartX;
     // Última casilla con adorno (para no poner dos pegados)
     int lastDecorX = -100;
+    bool goingToNext;
 
     void Start()
     {
@@ -85,6 +99,16 @@ public class LevelGenerator : MonoBehaviour
         nextChestX = startX + 40f;
         nextWeaponX = startX + 60f;
         nextArmorX = startX + metersBetweenArmors;
+
+        Invoke(nameof(ShowStartMessage), 0.3f);
+
+        // Las armas solo salen de baúles: las puestas a mano en la escena se cambian por un baúl con esa arma
+        foreach (WeaponPickup loose in FindObjectsByType<WeaponPickup>())
+        {
+            if (loose.Weapon == null) continue;
+            PlaceChest(loose.transform.position.x, TreasureChest.Content.Weapon, loose.Weapon);
+            Destroy(loose.gameObject);
+        }
     }
 
     void Update()
@@ -96,17 +120,51 @@ public class LevelGenerator : MonoBehaviour
 
         // Se cuenta desde lo más lejos que ha llegado (Noah puede retroceder un poco)
         RemoveBehind(playerStartX + player.Meters - removeBehind);
+
+        CheckNextLevel();
     }
 
-    // 0 al empezar, 1 a la dificultad máxima
-    private float Difficulty => Mathf.Clamp01((nextX - playerStartX) / metersToMaxDifficulty);
+    // minDifficulty al empezar, 1 a la dificultad máxima
+    private float Difficulty => Mathf.Lerp(minDifficulty, 1f, (nextX - playerStartX) / metersToMaxDifficulty);
+
+    // ---------- Cambio de nivel ----------
+
+    private void ShowStartMessage()
+    {
+        ScoreManager hud = FindAnyObjectByType<ScoreManager>();
+        if (hud != null && startMessage != "") hud.ShowMessage(startMessage, 2.5f);
+        if (startVoice != "") Narrator.Say(startVoice);
+    }
+
+    // Al llegar a la meta avisa y, un momento después, carga el nivel siguiente (los puntos se conservan)
+    private void CheckNextLevel()
+    {
+        if (goingToNext || nextScene == "" || player.IsDead || player.IsDown || player.Meters < metersToNextLevel) return;
+        goingToNext = true;
+
+        if (!Application.CanStreamedLevelBeLoaded(nextScene))
+        {
+            Debug.LogWarning("LevelGenerator: la escena " + nextScene + " no está en la lista de escenas (Build Profiles)");
+            return;
+        }
+
+        ScoreManager hud = FindAnyObjectByType<ScoreManager>();
+        if (hud != null) hud.ShowMessage("¡NIVEL 2!", 1.5f);
+        Invoke(nameof(LoadNextLevel), 1.5f);
+    }
+
+    private void LoadNextLevel()
+    {
+        // Si ha perdido justo al llegar, se queda en la pantalla de fin
+        if (!player.IsDead) SceneManager.LoadScene(nextScene);
+    }
 
     // ---------- Tramos ----------
 
     private void BuildPiece()
     {
         float d = Difficulty;
-        int choice = Random.Range(0, 8);
+        int choice = Random.Range(0, hardPieces ? 10 : 8);
 
         switch (choice)
         {
@@ -118,6 +176,8 @@ public class LevelGenerator : MonoBehaviour
             case 5: Skeleton(); break;
             case 6: Ghost(); break;
             case 7: HighPlatforms(); break;
+            case 8: Ambush(); break;
+            case 9: PitAndSpikes(); break;
         }
 
         // Un baúl de vez en cuando, en un trozo de suelo llano
@@ -127,14 +187,11 @@ public class LevelGenerator : MonoBehaviour
             Chest();
         }
 
-        // Un arma en el suelo de vez en cuando
+        // Un baúl con un arma de vez en cuando
         if (nextX >= nextWeaponX)
         {
             nextWeaponX = nextX + metersBetweenWeapons * Random.Range(0.8f, 1.2f);
-            int x = nextX;
-            Ground(5, 0);
-            WeaponData weapon = chestWeapons[Random.Range(0, chestWeapons.Length)];
-            WeaponPickup.Spawn(weapon, new Vector3(x + 2.5f, 1f, 0f)).transform.SetParent(spawned);
+            WeaponChest();
         }
 
         // Una armadura de vez en cuando, un poco alta (hay que saltar para cogerla)
@@ -248,18 +305,54 @@ public class LevelGenerator : MonoBehaviour
         if (Random.value < 0.3f + Difficulty * 0.5f) Spawn(walkerPrefab, x + 12, 0f);
     }
 
+    // Emboscada (nivel 2): un esqueleto que anda, otro que tira huesos y un fantasma
+    private void Ambush()
+    {
+        int x = nextX;
+        Ground(18, 0);
+        Spawn(walkerPrefab, x + 6, 0f);
+        Spawn(skeletonPrefab, x + 12, 0f);
+        Spawn(ghostPrefab, x + 15, 4f);
+    }
+
+    // Un hueco y, al caer al otro lado, unos pinchos (nivel 2)
+    private void PitAndSpikes()
+    {
+        Ground(4, 0);
+        int gap = Random.Range(2, 4);
+        CoinArc(nextX, nextX + gap, 0);
+        nextX += gap;
+        int x = nextX;
+        Ground(12, 0);
+        Spawn(spikePrefab, x + 7, 0f);
+    }
+
     private void Chest()
     {
         int x = nextX;
         Ground(6, 0);
-        GameObject chest = Spawn(chestPrefab, x + 3, 0f);
-        TreasureChest treasure = chest.GetComponent<TreasureChest>();
 
         // Corazón si le faltan (a veces), escudo si no lo lleva (a veces) y si no, un arma
         float roll = Random.value;
-        if (player.Hearts < player.MaxHearts && roll < 0.35f) treasure.Setup(TreasureChest.Content.Heart, null);
-        else if (!player.HasShield && roll < 0.7f) treasure.Setup(TreasureChest.Content.Shield, null);
-        else treasure.Setup(TreasureChest.Content.Weapon, chestWeapons[Random.Range(0, chestWeapons.Length)]);
+        if (player.Hearts < player.MaxHearts && roll < 0.35f) PlaceChest(x + 3, TreasureChest.Content.Heart, null);
+        else if (!player.HasShield && roll < 0.7f) PlaceChest(x + 3, TreasureChest.Content.Shield, null);
+        else PlaceChest(x + 3, TreasureChest.Content.Weapon, RandomWeapon());
+    }
+
+    // Un baúl que siempre lleva un arma
+    private void WeaponChest()
+    {
+        int x = nextX;
+        Ground(6, 0);
+        PlaceChest(x + 3, TreasureChest.Content.Weapon, RandomWeapon());
+    }
+
+    private WeaponData RandomWeapon() => chestWeapons[Random.Range(0, chestWeapons.Length)];
+
+    // Pone un baúl sobre el suelo normal, con esto dentro
+    private void PlaceChest(float x, TreasureChest.Content content, WeaponData weapon)
+    {
+        Spawn(chestPrefab, x, 0f).GetComponent<TreasureChest>().Setup(content, weapon);
     }
 
     // ---------- Piezas básicas ----------

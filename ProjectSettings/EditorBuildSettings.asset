@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Village.unity
     guid: 5a23b3c1a5eee5a4ebe8f2be9c648c98
   - enabled: 1
+    path: Assets/Scenes/Cemetery.unity
+    guid: 9377ec6490bd47f3984c2e9af91fd9b4
+  - enabled: 1
     path: Assets/Scenes/Credit.unity
     guid: a56e5ec53727f74469bc475a011edf4a
   m_configObjects:

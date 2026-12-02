@@ -1,8 +1,10 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 // Fondo con efecto parallax que sigue a la cámara.
 // Cada capa es un objeto con 3 copias del mismo dibujo una al lado de otra (izquierda, centro, derecha),
 // así se puede repetir sin fin hacia los lados.
+// Si existen los dibujos Resources/Fondos/(nombre de la escena)/Capa0, Capa1..., los usa en lugar de los de la escena.
 // followX / followY: 1 = se mueve con la cámara (parece muy lejos, como el cielo)
 //                    0 = se queda quieto en el mundo (como el suelo)
 // Se ejecuta después de que Cinemachine mueva la cámara, para que el fondo no tiemble.
@@ -29,8 +31,16 @@ public class ParallaxBackground : MonoBehaviour
         cameraTransform = Camera.main.transform;
         cameraStartPosition = cameraTransform.position;
 
-        foreach (Layer layer in layers)
+        string folder = "Fondos/" + SceneManager.GetActiveScene().name + "/Capa";
+        for (int i = 0; i < layers.Length; i++)
         {
+            Layer layer = layers[i];
+            Sprite realSprite = Resources.Load<Sprite>(folder + i);
+            if (realSprite != null)
+            {
+                foreach (SpriteRenderer copy in layer.root.GetComponentsInChildren<SpriteRenderer>()) copy.sprite = realSprite;
+            }
+
             // Todas las capas empiezan centradas en la cámara
             layer.root.position = new Vector3(cameraStartPosition.x, cameraStartPosition.y, layer.root.position.z);
             layer.startPosition = layer.root.position;

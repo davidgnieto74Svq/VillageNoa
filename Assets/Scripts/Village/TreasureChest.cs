@@ -38,19 +38,21 @@ public class TreasureChest : MonoBehaviour
         Sparkles.Burst(transform.position + Vector3.up, 20, 0.8f, new Color(1f, 0.85f, 0.3f));
 
         Vector3 above = transform.position + Vector3.up * 1.6f;
+        // El premio va en el mismo grupo que el baúl, así el generador lo borra si se queda atrás
+        Transform group = transform.parent;
         switch (content)
         {
             case Content.Weapon:
-                if (weapon != null) WeaponPickup.Spawn(weapon, above);
+                if (weapon != null) WeaponPickup.Spawn(weapon, above).transform.SetParent(group);
                 break;
             case Content.Heart:
-                HeartPickup.Spawn(heartSprite, above);
+                HeartPickup.Spawn(heartSprite, above).transform.SetParent(group);
                 break;
             case Content.Shield:
-                ShieldPickup.Spawn(shieldSprite, above);
+                ShieldPickup.Spawn(shieldSprite, above).transform.SetParent(group);
                 break;
             case Content.Armor:
-                ArmorPickup.Spawn(armorSprite, above);
+                ArmorPickup.Spawn(armorSprite, above).transform.SetParent(group);
                 break;
             case Content.Coins:
                 GameSession.AddPoints(coinPoints);
