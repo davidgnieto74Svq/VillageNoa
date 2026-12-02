@@ -55,3 +55,8 @@ sysinfo.txt
 # Escenas de recuperación que crea Unity si se cierra de golpe
 [Aa]ssets/_Recovery/
 [Aa]ssets/_Recovery.meta
+# Muestras de personajes de Unity (223 MB, el juego no las usa)
+[Aa]ssets/2D Animated Characters samples/
+[Aa]ssets/2D Animated Characters samples.meta
+# Archivo de solución que genera Unity
+*.slnx
