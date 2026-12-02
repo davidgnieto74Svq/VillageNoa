@@ -525,7 +525,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<color=#FFE033>ESPACIO</color>   SALTAR (MANTENER = M\xC1S ALTO)\n<color=#FFE033>S</color>   ESPADA (NO SE GASTA)\n<color=#FFE033>A</color>   LANZAR EL ARMA QUE COGES (10 VECES)\n<color=#FFE033>FLECHA DERECHA</color>   CORRER M\xC1S R\xC1PIDO\n<color=#FFE033>FLECHA IZQUIERDA</color>   RETROCEDER\n<color=#FFE033>FLECHA ABAJO</color>   AGACHARSE\n<color=#FFE033>ESC</color>   PAUSA"
+  m_text: "<color=#FFE033>ESPACIO</color>   SALTAR (MANTENER = M\xC1S ALTO)\n<color=#FFE033>S</color>   ESPADA (NO SE GASTA)\n<color=#FFE033>A</color>   LANZAR ARMA 10 VECES (SIN ARMA: ESPADA)\n<color=#FFE033>FLECHA DERECHA</color>   CORRER M\xC1S R\xC1PIDO\n<color=#FFE033>FLECHA IZQUIERDA</color>   RETROCEDER\n<color=#FFE033>FLECHA ABAJO</color>   AGACHARSE\n<color=#FFE033>ESC</color>   PAUSA"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: eebfe1d4333603e4d9bf6e101a598ff6, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: b44b8a8f9933678478bca303ea17546f, type: 2}
@@ -809,7 +809,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: fd00b29c3d9553d4c8e0ab3b572af409, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5264f7779d634266bf3e34ad10709ed7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
