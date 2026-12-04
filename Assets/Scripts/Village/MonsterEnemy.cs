@@ -55,6 +55,7 @@ public class MonsterEnemy : MonoBehaviour
         baseY = transform.position.y;
         nextThrow = Time.time + throwEvery;
         PlayAnimation("idle");
+        GroundShadow.Attach(gameObject, body.bounds.size.x * 1.5f, groundLayers);
     }
 
     void Update()

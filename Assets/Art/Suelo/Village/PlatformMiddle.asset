@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39389d2cb2cfcf7449b54c16f1723e91, type: 3}
+  m_Name: PlatformMiddle
+  m_EditorClassIdentifier: Assembly-CSharp::VariantTile
+  sprites:
+  - {fileID: 1178759022, guid: 2a1576153695bd54d905e399929902ee, type: 3}
+  - {fileID: -968266721, guid: 2a1576153695bd54d905e399929902ee, type: 3}
+  - {fileID: 399646109, guid: 2a1576153695bd54d905e399929902ee, type: 3}
+  - {fileID: 1925195290, guid: 2a1576153695bd54d905e399929902ee, type: 3}
+  columns: 4
+  rows: 1
+  colliderType: 2

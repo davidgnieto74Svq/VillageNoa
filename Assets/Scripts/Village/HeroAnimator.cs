@@ -115,10 +115,12 @@ public class HeroAnimator : MonoBehaviour
 
     private void GrowShield(ISkeletonAnimation animated)
     {
-        if (shield == null || player.ShieldCharges <= 1) return;
-        float scale = 1f + growPerExtraCharge * (player.ShieldCharges - 1);
-        shield.ScaleX *= scale;
-        shield.ScaleY *= scale;
+        if (shield == null) return;
+        // Siempre desde su tamaño original (las animaciones no lo tocan, así no se acumula
+        // cada fotograma y vuelve a su tamaño al perder escudos)
+        float scale = 1f + growPerExtraCharge * Mathf.Max(0, player.ShieldCharges - 1);
+        shield.ScaleX = shield.Data.ScaleX * scale;
+        shield.ScaleY = shield.Data.ScaleY * scale;
     }
 
     private void StartAction(string animationName, float speed)

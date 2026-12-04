@@ -23,20 +23,20 @@ public class HeroPlayer : MonoBehaviour
 {
     [Header("Carrera")]
     // Velocidad al empezar y velocidad máxima (sin tocar nada)
-    [SerializeField] private float startSpeed = 6f;
-    [SerializeField] private float maxSpeed = 10f;
+    [SerializeField] private float startSpeed = 4f;
+    [SerializeField] private float maxSpeed = 6.5f;
     // Metros que tarda en llegar a la velocidad máxima
     [SerializeField] private float metersToMaxSpeed = 1500f;
     // Todas las velocidades de andar se multiplican por esto (menos de 1 = más lento y más fácil)
     [SerializeField] private float speedMultiplier = 0.8f;
     // Con la flecha derecha va esto más rápido
     [SerializeField] private float fastMultiplier = 1.5f;
-    // Velocidad al retroceder con la flecha izquierda
+    // Velocidad al retroceder con la flecha izquierda (no le afecta speedMultiplier)
     [SerializeField] private float backSpeed = 5f;
     // Agachado va a esta parte de la velocidad
     [SerializeField] private float crouchMultiplier = 0.6f;
     // Lo que puede retroceder desde lo más lejos que ha llegado
-    [SerializeField] private float maxBacktrack = 20f;
+    [SerializeField] private float maxBacktrack = 30f;
     // Lo rápido que cambia de velocidad
     [SerializeField] private float acceleration = 45f;
 
@@ -109,7 +109,9 @@ public class HeroPlayer : MonoBehaviour
     public bool IsDead { get; private set; }
     // Ha perdido un corazón (o ha caído a un barranco) y espera para reaparecer
     public bool IsDown { get; private set; }
-    // Mientras espera tras caer a un barranco no se le ve
+    // Ha entrado en la casa de la meta: ya no se mueve ni le pueden golpear
+    public bool IsFinished { get; private set; }
+    // Mientras espera tras caer a un barranco, o dentro de la casa, no se le ve
     public bool IsHidden { get; private set; }
     public bool IsInvulnerable => Time.time < invulnerableUntil;
     // Armadura: mientras dura los enemigos y los pinchos no le hacen daño, y los malos que toca desaparecen
@@ -168,11 +170,12 @@ public class HeroPlayer : MonoBehaviour
         furthestX = startX;
         lastSafePosition = transform.position;
         Time.timeScale = 1f;
+        GroundShadow.Attach(gameObject, standSize.x * 1.8f, groundLayers);
     }
 
     void Update()
     {
-        if (IsDead || Time.timeScale == 0f) return;
+        if (IsDead || IsFinished || Time.timeScale == 0f) return;
 
         if (IsDown)
         {
@@ -193,15 +196,16 @@ public class HeroPlayer : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (IsDead || IsDown) return;
+        if (IsDead || IsDown || IsFinished) return;
 
         // Sin tocar nada corre solo, cada vez más rápido
         float progress = Mathf.Clamp01(Meters / metersToMaxSpeed);
         float runSpeed = Mathf.Lerp(startSpeed, maxSpeed, progress);
         float target = runSpeed;
         if (moveInput > 0.1f) target = runSpeed * fastMultiplier;
-        if (moveInput < -0.1f) target = -backSpeed;
         target *= speedMultiplier;
+        // Retroceder va a su propia velocidad, para que se note bien
+        if (moveInput < -0.1f) target = -backSpeed;
         if (IsCrouching) target *= crouchMultiplier;
         if (Time.time < stunnedUntil) target *= 0.4f;
         // Recién reaparecido: parado hasta que pase un momento o se mueva
@@ -417,7 +421,7 @@ public class HeroPlayer : MonoBehaviour
     // Devuelve true si el golpe se ha parado (con la armadura o el escudo; el escudo pierde una carga).
     public bool TakeHit(Vector2 fromPosition)
     {
-        if (IsDead || IsDown) return false;
+        if (IsDead || IsDown || IsFinished) return false;
         if (IsArmored) return true;
         if (IsInvulnerable) return false;
 
@@ -444,6 +448,7 @@ public class HeroPlayer : MonoBehaviour
 
     private void FellInPit()
     {
+        int heartsBefore = Hearts;
         LoseEnergy();
         if (IsDead) return;
 
@@ -451,7 +456,8 @@ public class HeroPlayer : MonoBehaviour
         GoDown();
         IsHidden = true;
         transform.position = FindRespawnPoint();
-        ShowMessage("¡SALTA EL BARRANCO!", respawnDelay);
+        // Si ha perdido un corazón se queda ese mensaje; si no, se le dice que salte
+        if (Hearts == heartsBefore) ShowMessage("¡SALTA EL BARRANCO!", respawnDelay);
     }
 
     // Se queda caído y sin control hasta que reaparece
@@ -465,6 +471,15 @@ public class HeroPlayer : MonoBehaviour
         moveInput = 0f;
         crouchInput = false;
         UpdateCrouch();
+        rb.linearVelocity = Vector2.zero;
+        rb.simulated = false;
+    }
+
+    // La llama la casa de la meta: entra y desaparece
+    public void Finish()
+    {
+        IsFinished = true;
+        IsHidden = true;
         rb.linearVelocity = Vector2.zero;
         rb.simulated = false;
     }

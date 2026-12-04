@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39389d2cb2cfcf7449b54c16f1723e91, type: 3}
+  m_Name: Right
+  m_EditorClassIdentifier: Assembly-CSharp::VariantTile
+  sprites:
+  - {fileID: 1322246344, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: -2138662353, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 1605896583, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 158326403, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: -963527445, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 1467727514, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: -1805530987, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 657911830, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: -702255066, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: -975498031, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 20495436, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 1889968006, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: -1360036066, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 2056630003, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: -945972724, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  - {fileID: 536958817, guid: 050234453d878ce42ba1868ce817849f, type: 3}
+  columns: 4
+  rows: 4
+  colliderType: 2

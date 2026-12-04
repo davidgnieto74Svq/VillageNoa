@@ -39,14 +39,8 @@ public class RunnerGameOver : MonoBehaviour
     {
         int meters = Mathf.FloorToInt(player.Meters);
         int score = GameSession.Score;
+        bool record = SaveBest(score);
         int best = PlayerPrefs.GetInt(BestKey, 0);
-        bool record = score > best;
-        if (record)
-        {
-            PlayerPrefs.SetInt(BestKey, score);
-            PlayerPrefs.Save();
-            best = score;
-        }
 
         resultText.text = meters + " METROS\n" + score + " PUNTOS\n" + (record ? "<color=#FFE033>¡NUEVO RÉCORD!</color>" : "RÉCORD: " + best);
         panel.SetActive(true);
@@ -56,12 +50,22 @@ public class RunnerGameOver : MonoBehaviour
         if (EventSystem.current != null && firstButton != null) EventSystem.current.SetSelectedGameObject(firstButton);
     }
 
-    // Botón "Otra vez"
+    // Guarda los puntos como récord si son más que el récord. Devuelve true si es un récord nuevo.
+    // También la usa la meta del último nivel.
+    public static bool SaveBest(int score)
+    {
+        if (score <= PlayerPrefs.GetInt(BestKey, 0)) return false;
+        PlayerPrefs.SetInt(BestKey, score);
+        PlayerPrefs.Save();
+        return true;
+    }
+
+    // Botón "Otra vez": partida nueva desde el principio (la aldea), también si ha perdido en el cementerio
     public void PlayAgain()
     {
         Time.timeScale = 1f;
         GameSession.StartNewGame();
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene("Village");
     }
 
     // Botón "Menú"

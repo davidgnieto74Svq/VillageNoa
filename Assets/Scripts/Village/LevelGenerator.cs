@@ -44,8 +44,9 @@ public class LevelGenerator : MonoBehaviour
     [SerializeField] private int startX = 20;
     // Construye hasta esta distancia por delante de Noah
     [SerializeField] private float buildAhead = 45f;
-    // Borra lo que está más atrás de esta distancia
-    [SerializeField] private float removeBehind = 30f;
+    // Borra lo que está más atrás de esta distancia (tiene que ser más que lo que puede retroceder Noah
+    // más media pantalla, para que no se vea el vacío)
+    [SerializeField] private float removeBehind = 45f;
     // Metros para llegar a la dificultad máxima
     [SerializeField] private float metersToMaxDifficulty = 1500f;
     // Dificultad con la que empieza el nivel (0 = fácil, 1 = la máxima)
@@ -60,9 +61,12 @@ public class LevelGenerator : MonoBehaviour
     [SerializeField] private float metersBetweenArmors = 250f;
 
     [Header("Nivel siguiente")]
-    // Escena a la que se pasa al llegar a esos metros (vacío = este nivel no tiene fin)
+    // Escena a la que se pasa al entrar en la casa de la meta, que sale a esos metros (vacío = este nivel no tiene fin)
     [SerializeField] private string nextScene = "Cemetery";
     [SerializeField] private float metersToNextLevel = 500f;
+    // Dibujo de la meta (en Resources) y mensaje al entrar en ella
+    [SerializeField] private string finishSprite = "Meta/CasaReal";
+    [SerializeField] private string finishMessage = "¡META!";
     // Mensaje y voz (Resources/Voz) al empezar el nivel (vacío = nada)
     [SerializeField] private string startMessage = "";
     [SerializeField] private string startVoice = "";
@@ -74,6 +78,12 @@ public class LevelGenerator : MonoBehaviour
     // Hierba delante de Noah (por encima de él, para dar profundidad)
     [SerializeField] private GameObject[] frontGrass;
     [Range(0f, 1f)] [SerializeField] private float frontGrassChance = 0.15f;
+
+    [Header("Aspecto realista")]
+    // Lo oscura que se ve la tierra en lo más hondo (0 = nada)
+    [Range(0f, 1f)] [SerializeField] private float soilShade = 0.6f;
+    // Lo oscuras que son las sombras de los adornos en el suelo (0 = sin sombras)
+    [Range(0f, 1f)] [SerializeField] private float decorShadow = 0.5f;
 
     const int Bottom = -10;
 
@@ -87,13 +97,15 @@ public class LevelGenerator : MonoBehaviour
     float playerStartX;
     // Última casilla con adorno (para no poner dos pegados)
     int lastDecorX = -100;
-    bool goingToNext;
+    bool finishBuilt;
+    Transform shade;
 
     void Start()
     {
         player = FindAnyObjectByType<HeroPlayer>();
         playerStartX = player.transform.position.x;
         spawned = new GameObject("Generado").transform;
+        CreateSoilShade();
         nextX = startX;
         removedUpTo = startX - 40;
         nextChestX = startX + 40f;
@@ -120,8 +132,33 @@ public class LevelGenerator : MonoBehaviour
 
         // Se cuenta desde lo más lejos que ha llegado (Noah puede retroceder un poco)
         RemoveBehind(playerStartX + player.Meters - removeBehind);
+    }
 
-        CheckNextLevel();
+    // La sombra de la tierra sigue a la cámara de lado a lado
+    void LateUpdate()
+    {
+        if (shade != null && Camera.main != null)
+        {
+            shade.position = new Vector3(Camera.main.transform.position.x, shade.position.y, 0f);
+        }
+    }
+
+    // Franja que oscurece la tierra hacia abajo (como si le diera menos luz), por delante del suelo
+    private void CreateSoilShade()
+    {
+        if (soilShade <= 0f) return;
+        GameObject go = new GameObject("Sombra de la tierra");
+        shade = go.transform;
+        shade.position = new Vector3(0f, -0.6f, 0f);
+        shade.localScale = new Vector3(80f, -0.6f - Bottom, 1f);
+        SpriteRenderer renderer = go.AddComponent<SpriteRenderer>();
+        renderer.sprite = SoftSprites.Gradient;
+        renderer.color = new Color(1f, 1f, 1f, soilShade);
+        // El suelo pasa al orden 1 y la sombra va justo por delante (2), por detrás de todo lo que está encima
+        TilemapRenderer groundRenderer = ground.GetComponent<TilemapRenderer>();
+        groundRenderer.sortingOrder = 1;
+        renderer.sortingLayerID = groundRenderer.sortingLayerID;
+        renderer.sortingOrder = 2;
     }
 
     // minDifficulty al empezar, 1 a la dificultad máxima
@@ -136,33 +173,55 @@ public class LevelGenerator : MonoBehaviour
         if (startVoice != "") Narrator.Say(startVoice);
     }
 
-    // Al llegar a la meta avisa y, un momento después, carga el nivel siguiente (los puntos se conservan)
-    private void CheckNextLevel()
+    // Suelo llano con la casa de la meta
+    private void Finish()
     {
-        if (goingToNext || nextScene == "" || player.IsDead || player.IsDown || player.Meters < metersToNextLevel) return;
-        goingToNext = true;
+        finishBuilt = true;
+        int x = nextX;
+        Ground(24, 0);
+        FinishHouse.Spawn(x + 12f, spawned, finishSprite, OnFinish);
+    }
 
-        if (!Application.CanStreamedLevelBeLoaded(nextScene))
-        {
-            Debug.LogWarning("LevelGenerator: la escena " + nextScene + " no está en la lista de escenas (Build Profiles)");
-            return;
-        }
-
+    // El héroe ha entrado en la casa: avisa y, un momento después, carga el nivel siguiente (los puntos se conservan)
+    private void OnFinish()
+    {
         ScoreManager hud = FindAnyObjectByType<ScoreManager>();
-        if (hud != null) hud.ShowMessage("¡NIVEL 2!", 1.5f);
-        Invoke(nameof(LoadNextLevel), 1.5f);
+        if (hud != null) hud.ShowMessage(finishMessage, 2.5f);
+        Narrator.Say("meta");
+        // Por si es el último nivel: los puntos cuentan para el récord
+        RunnerGameOver.SaveBest(GameSession.Score);
+        Invoke(nameof(LoadNextLevel), 2.5f);
     }
 
     private void LoadNextLevel()
     {
-        // Si ha perdido justo al llegar, se queda en la pantalla de fin
-        if (!player.IsDead) SceneManager.LoadScene(nextScene);
+        // Si la escena no existe o no está en la lista de escenas (Build Profiles), vuelve al menú
+        // para que el héroe no se quede atascado dentro de la casa
+        if (Application.CanStreamedLevelBeLoaded(nextScene))
+        {
+            SceneManager.LoadScene(nextScene);
+            return;
+        }
+        Debug.LogWarning("LevelGenerator: la escena " + nextScene + " no está en la lista de escenas (Build Profiles)");
+        SceneManager.LoadScene("Menu");
     }
 
     // ---------- Tramos ----------
 
     private void BuildPiece()
     {
+        // Al llegar a los metros de la meta se pone la casa, y después ya solo hay suelo llano
+        if (finishBuilt)
+        {
+            Ground(10, 0);
+            return;
+        }
+        if (nextScene != "" && nextX >= playerStartX + metersToNextLevel)
+        {
+            Finish();
+            return;
+        }
+
         float d = Difficulty;
         int choice = Random.Range(0, hardPieces ? 10 : 8);
 
@@ -380,13 +439,32 @@ public class LevelGenerator : MonoBehaviour
             if (decorProps != null && decorProps.Length > 0 && x - lastDecorX >= 3 && Random.value < decorChance)
             {
                 lastDecorX = x;
-                Spawn(decorProps[Random.Range(0, decorProps.Length)], x + 0.5f, height);
+                GameObject prop = Spawn(decorProps[Random.Range(0, decorProps.Length)], x + 0.5f, height);
+                AddDecorShadow(prop, height);
             }
             if (frontGrass != null && frontGrass.Length > 0 && Random.value < frontGrassChance)
             {
                 Spawn(frontGrass[Random.Range(0, frontGrass.Length)], x + Random.Range(0f, 1f), height);
             }
         }
+    }
+
+    // Sombra suave en el suelo, al pie de un adorno (árbol, valla, farola...)
+    private void AddDecorShadow(GameObject prop, float height)
+    {
+        if (decorShadow <= 0f) return;
+        Renderer propRenderer = prop.GetComponentInChildren<Renderer>();
+        if (propRenderer == null) return;
+        float width = Mathf.Min(propRenderer.bounds.size.x, 4f) * 0.9f;
+
+        GameObject go = new GameObject("Sombra");
+        go.transform.SetParent(prop.transform, true);
+        go.transform.position = new Vector3(propRenderer.bounds.center.x, height + 0.04f, 0f);
+        go.transform.localScale = new Vector3(width, width * 0.22f, 1f);
+        SpriteRenderer renderer = go.AddComponent<SpriteRenderer>();
+        renderer.sprite = SoftSprites.Shadow;
+        renderer.color = new Color(1f, 1f, 1f, decorShadow);
+        renderer.sortingOrder = 3;
     }
 
     // Elige la baldosa de cada casilla según si tiene suelo encima o a los lados

@@ -70,7 +70,8 @@ public class WeaponPickup : MonoBehaviour
     }
 
     // Dibuja el círculo una sola vez: amarillo, más transparente por dentro y con el borde marcado. Mide 1 unidad
-    private static Sprite HaloSprite()
+    // También la usa el baúl con arma, para la señal que lleva encima
+    public static Sprite HaloSprite()
     {
         if (haloSprite != null) return haloSprite;
 
